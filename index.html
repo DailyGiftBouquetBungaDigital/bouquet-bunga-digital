@@ -38,6 +38,10 @@
             picSee: "https://picsee.io/id"
         };
 
+        const LINK_ADSTERRA = {
+            directLink: "https://arwf.org/4/0c20554576ac00e7807a07e475a942d4"
+        };
+
         const LINK_BUNGA = {
             matahari1: "https://cdn.jsdelivr.net/gh/dailygif/sayang@1973fdb946a88f7a662577b64d3be8723c394db2/5E2D91EE-6C5B-4F10-8151-4C0973200D2C.png",
             matahariCampuran: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/80C3E394-4D04-44A7-BB3C-42060D43C724.png",
@@ -303,6 +307,10 @@
         
         .bq-minimal-link.link-back-style { background: rgba(255, 255, 255, 0.85) !important; color: #7a6e6a !important; border: 1px solid #ede5e2 !important; }
         .bq-minimal-link.link-back-style:hover { background: #ffffff !important; color: #800020 !important; border-color: #800020 !important; }
+
+        .bq-ad-banner-slot { width: 100%; max-width: 350px; margin: 14px auto; text-align: center; min-height: 40px; }
+        .bq-direct-ad-btn { display: block; width: 100%; max-width: 320px; margin: 4px auto; padding: 11px 18px; border-radius: 50px; background: #fffcf7; color: #800020 !important; border: 1px dashed #c5a059; font-size: 0.78rem; font-weight: 600; text-decoration: none !important; box-sizing: border-box; transition: all 0.25s ease; }
+        .bq-direct-ad-btn:hover { background: #fff4df; border-style: solid; }
         
         .bq-modal-profile-btn { display: block; text-align: center; text-decoration: none; background: #c5a059; color: #ffffff; padding: 12px; border-radius: 25px; font-size: 0.85rem; font-weight: 600; box-shadow: 0 4px 12px rgba(197, 160, 89, 0.3); transition: all 0.3s; margin: 15px 22px 5px 22px; border: 1px solid rgba(0,0,0,0.05); }
 
@@ -388,7 +396,7 @@
 
         <div id="creator-view">
             <div id="step-1" class="bq-step-content">
-                <h2 class="bq-section-title">Pilih Bunga Bouquet pilihanmu</h2>
+                <h2 class="bq-section-title">Pilih Bouquet Bunga pilihanmu</h2>
                 <p class="bq-subtitle" id="step-1-instruction">Silakan tentukan menu daftar kategori Bouquet bunga terlebih dahulu.</p>
                 
                 <div class="bq-vertical-menu-list" id="category-menu-grid">
@@ -527,12 +535,22 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- 3. Banner / Native Ad -->
+                <div class="bq-ad-banner-slot">
+                    <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/79f7d2257b806be1f0023630eb63ba90"></script>
+                    <div id="container-79f7d2257b806be1f0023630eb63ba90"></div>
+                </div>
                 
                 <div id="final-action-block" class="smooth-reveal-block bq-text-link-menu" style="max-width: 350px; margin: 0 auto;">
                     <div id="sub-action-buttons-group">
                         <button type="button" id="btn-generate-link" class="bq-minimal-link link-save-style" onclick="buildAndGenerateLink()">Buat &amp; Salin Tautan</button>
                         <button type="button" class="bq-minimal-link link-img-style" onclick="simpanGambarKarya('creator')">Simpan Sebagai Gambar </button>
                         <button type="button" id="btn-download-gif-creator" class="bq-minimal-link link-gif-style" onclick="simpanGifKarya('creator')">Simpan Sebagai GIF</button>
+
+                        <!-- 1. Direct Link -->
+                        <a href="https://arwf.org/4/0c20554576ac00e7807a07e475a942d4" target="_blank" rel="noopener noreferrer" class="bq-direct-ad-btn">Lihat Kejutan / Sponsor</a>
+
                         <button type="button" class="bq-minimal-link link-back-style" onclick="kembaliDariLangkah6()">← Kembali Edit Karya</button>
                         
                         <div id="share-output" class="bq-share-section bq-hidden">
@@ -581,6 +599,7 @@
             <div id="receiver-action-block" style="width: 100%; max-width: 350px; margin: 20px auto 0 auto; padding-bottom: 50px; box-sizing: border-box;">
                 <button type="button" class="bq-btn bq-finish-btn" style="background: #c5a059; margin-bottom: 10px; width: 100%;" onclick="simpanGambarKarya('receiver')">Simpan Sebagai Gambar (9:16)</button>
                 <button type="button" id="btn-download-gif-receiver" class="bq-btn bq-finish-btn" style="background: #9e2a47; margin-bottom: 12px; width: 100%;" onclick="simpanGifKarya('receiver')">Simpan Sebagai GIF HD (9:16)</button>
+                <a href="https://arwf.org/4/0c20554576ac00e7807a07e475a942d4" target="_blank" rel="noopener noreferrer" class="bq-direct-ad-btn" style="margin-bottom: 10px;">Buka Link Spesial</a>
                 <button type="button" class="bq-btn bq-finish-btn" style="background: rgba(255,255,255,0.9); color: #800020; border: 1px solid #800020; width: 100%;" onclick="resetToHome()">Buat Bouquet custom Sendiri</button>
             </div>
         </div>
@@ -1302,21 +1321,16 @@
         });
     }
 
-    /* =====================================================================
-       ENCODER GIF89a HD (TANPA DEPENDENSI EKSTERNAL)
-       ===================================================================== */
     function encodeGifFrames(frames, width, height, delayCentiseconds) {
         const out = [];
         const writeByte = (b) => out.push(b & 0xff);
         const writeBytes = (arr) => { for (let i = 0; i < arr.length; i++) out.push(arr[i] & 0xff); };
         const writeShort = (v) => { writeByte(v); writeByte(v >> 8); };
 
-        // Header GIF89a
         writeBytes([0x47, 0x49, 0x46, 0x38, 0x39, 0x61]);
         writeShort(width);
         writeShort(height);
 
-        // Global Color Table 256 warna (RGB 3-3-2)
         writeByte(0x80 | 0x70 | 0x07);
         writeByte(0x00);
         writeByte(0x00);
@@ -1330,7 +1344,6 @@
             writeByte(Math.round(b));
         }
 
-        // Netscape 2.0 Looping Extension (infinite loop)
         writeBytes([0x21, 0xff, 0x0b]);
         writeBytes([0x4e, 0x45, 0x54, 0x53, 0x43, 0x41, 0x50, 0x45, 0x32, 0x2e, 0x30]);
         writeBytes([0x03, 0x01, 0x00, 0x00, 0x00]);
@@ -1537,7 +1550,6 @@
                 scrollY: -window.scrollY
             });
 
-            // Rasio 9:16 HD untuk GIF
             const gifW = 450;
             const gifH = 800;
             const static916Canvas = gambarKeKanvas916(rawCanvas, gifW, gifH, targetBg);
@@ -1635,3 +1647,6 @@
         else modal.classList.remove('active');
     }
 </script>
+
+<!-- 2. Script Iklan Adsterra -->
+<script data-cfasync="false" src="https://bicea.org/14/9e952118a924c762d9807e5e49267c2e"></script>
