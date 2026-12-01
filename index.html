@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>DailyGift Bouquet Digital Premium, Elegan & Custom Online</title>
+    <meta name="description" content="Rangkai ungkapan cinta secara daring dengan tampilan yang elegan, rapi, dan penuh makna. Custom Bouquet digitalmu dengan kelopak gugur premium dan unduh hasil gambar Super HD.">
+    <meta name="keywords" content="Bouquet digital, digital bouquet, custom Bouquet online, hadiah digital, web ucapan romantis, custom hadiah online, dailygift, ramor">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="DailyGift">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- =====================================================================
+         PUSAT SEMUA LINK (TARUH DI PALING ATAS AGAR MUDAH DIUBAH)
+         ===================================================================== -->
+    <script type="text/javascript">
+        const LINK_SOSMED = {
+            saweria: "https://saweria.co/DailyGift",
+            instagram: "https://www.instagram.com/itsramor?igsh=MWRvbTVncW15bwtrMA%3D%3D&utm_source=qr",
+            youtube: "https://youtube.com/@dailygifindonesia?si=XdV88Yxds6Lq0mLS"
+        };
+
+        const LINK_PROFIL = {
+            author: "https://bouquetdailygift.github.io/BouquetDailyGift/"
+        };
+
+        const LINK_ICON = {
+            fullscreenToggle: "https://cdn.jsdelivr.net/gh/iyamrm02-alt/foto-foto@e15a6b4d9d59ab897e84fd3ee68d6ed639883adf/0EC60AAB-75B8-4DC5-BB84-6785616C887B.png",
+            saweria: "https://cdn.jsdelivr.net/gh/iyamrm02-alt/foto-foto@0de8652f37c9a14ad30cc03bd7b10204c68f4700/004BFFB1-8720-45A2-BE4D-216FA5C557D8.png",
+            instagram: "https://cdn-icons-png.flaticon.com/512/174/174855.png",
+            youtube: "https://cdn-icons-png.flaticon.com/512/1384/1384060.png"
+        };
+
+        const LINK_SHORTENER = {
+            shortLinkMe: "https://short-link.me/id/",
+            l8Nu: "https://l8.nu/id/",
+            picSee: "https://picsee.io/id"
+        };
+
+        const LINK_BUNGA = {
+            matahari1: "https://cdn.jsdelivr.net/gh/dailygif/sayang@1973fdb946a88f7a662577b64d3be8723c394db2/5E2D91EE-6C5B-4F10-8151-4C0973200D2C.png",
+            matahariCampuran: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/80C3E394-4D04-44A7-BB3C-42060D43C724.png",
+            elegantRose: "https://cdn.jsdelivr.net/gh/dailygif/sayang@dfe7c674c3abcbd966641eb870b4b24e21453fe5/9B94CBC7-932D-473B-8A37-9E36CF02DB47.png",
+            clasicRose: "https://cdn.jsdelivr.net/gh/dailygif/sayang@dfe7c674c3abcbd966641eb870b4b24e21453fe5/49AF1632-A41A-4508-A17B-D51FE0FAC9FB.png",
+            tulipWhitePink: "https://cdn.jsdelivr.net/gh/dailygif/sayang@85790c6be73311616dec26fba3d31ee9f9732b46/6F5F4352-4B96-4801-A63F-4DDDAA32D2AF.png",
+            tulipMerahKuning: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/FD86678E-B28E-4092-836D-025EF0CB0FCE.png",
+            tulipPink: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/C3D009CF-0FC6-41BF-9C50-3998C4983E5B.png",
+            tulipPinkKuning: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/7516E1F6-3D34-4E0C-86F9-9E14C5D11D7A.png",
+            whiteLily: "https://cdn.jsdelivr.net/gh/dailygif/sayang@a0162904e797c853127be7fd6686381c7130d6b8/339A36C1-65A7-46C5-A115-0453D7AFE8E4.png",
+            campuran1: "https://cdn.jsdelivr.net/gh/dailygif/sayang@a0162904e797c853127be7fd6686381c7130d6b8/82EABDE7-41F9-4CC4-BC8F-638C1D48654B.png",
+            campuran2: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/38511526-C8F9-4DF4-BBF0-B0A88324B16B.png",
+            brownCampur: "https://cdn.jsdelivr.net/gh/dailygif/asri@610b95d418c15d278e5a41f22dc2d9fe0f609cec/E93DF109-FCB6-4D23-BD33-BFED4309C856.png"
+        };
+
+        const ASSET_BOUQUETS = {
+            'A': {
+                name: 'Koleksi Matahari',
+                items: [
+                    { id: 'Matahari 1', name: 'Matahari kuning', img: LINK_BUNGA.matahari1 },
+                    { id: 'Matahari Campuran', name: 'Matahari Campuran', img: LINK_BUNGA.matahariCampuran }
+                ]
+            },
+            'B': {
+                name: 'Koleksi Rose',
+                items: [
+                    { id: 'Elegant Rose', name: 'Elegant Rose', img: LINK_BUNGA.elegantRose },
+                    { id: 'Clasic Rose', name: 'Rose Clasic', img: LINK_BUNGA.clasicRose }
+                ]
+            },
+            'C': {
+                name: 'Koleksi Tulip',
+                items: [
+                    { id: 'Tulip White Pink', name: 'Tulip W&P', img: LINK_BUNGA.tulipWhitePink },
+                    { id: 'Tulip Merah Kuning', name: 'Tulip Merah Kuning', img: LINK_BUNGA.tulipMerahKuning },
+                    { id: 'Tulip Pink', name: 'Tulip Pink', img: LINK_BUNGA.tulipPink },
+                    { id: 'Tulip Pink Kuning', name: 'Tulip Pink & Kuning', img: LINK_BUNGA.tulipPinkKuning }
+                ]
+            },
+            'D': {
+                name: 'Koleksi Lily',
+                items: [
+                    { id: 'White Lily', name: 'Bouquet White Lily', img: LINK_BUNGA.whiteLily }
+                ]
+            },
+            'E': {
+                name: 'Koleksi Campuran',
+                items: [
+                    { id: 'Campuran 1', name: 'Bouquet Campuran Elegan', img: LINK_BUNGA.campuran1 },
+                    { id: 'Campuran 2', name: 'Boquet Campuran Asri', img: LINK_BUNGA.campuran2 }
+                ]
+            },
+            'F': {
+                name: 'Koleksi Khusus',
+                items: [
+                    { id: 'Brown Campur', name: 'Brown Campuran', img: LINK_BUNGA.brownCampur }
+                ]
+            }
+        };
+
+        const ASSET_PAPERS = [
+            {id: 'Classic', name: 'Classic (Garis)', hex: '#f4ede2', text: '#5a4a3a', lined: true},
+            {id: 'Minimalist', name: 'White (Garis)', hex: '#ffffff', text: '#222222', lined: true},
+            {id: 'SoftPink', name: 'Soft Pink Card', hex: '#fff0f5', text: '#6b4f5b', lined: false},
+            {id: 'VintageSage', name: 'Sage Green', hex: '#e2ece9', text: '#3f514b', lined: false},
+            {id: 'Oceanwarm', name: 'Soft Blue', hex: '#eaf2f8', text: '#2c4356', lined: true},
+            {id: 'SweetCream', name: 'Cream (Garis)', hex: '#fdf7e7', text: '#5d543f', lined: false},
+            {id: 'LilacMist', name: 'Soft Lilac', hex: '#f3eaf8', text: '#523f5e', lined: false}
+        ];
+
+        const ASSET_BACKGROUNDS = [
+            {id: 'Maroon', name: 'Merah Maroon', val: '#800020', isStarry: false},
+            {id: 'White', name: 'Putih Bersih', val: '#ffffff', isStarry: false},
+            {id: 'SoftPink', name: 'Warna Pink', val: '#fcdcd2', isStarry: false},
+            {id: 'Lavender', name: 'Lavender', val: '#e6e6fa', isStarry: false},
+            {id: 'Sage', name: 'Sage Green', val: '#cadbc8', isStarry: false},
+            {id: 'MidnightBlue', name: 'Midnight Blue', val: '#1e2a3a', isStarry: false},
+            {id: 'WarmTerracotta', name: 'Terracotta', val: '#c87a65', isStarry: false},
+            {id: 'StarryNight', name: 'Starry Night', val: 'starry', isStarry: true}
+        ];
+
+        const ASSET_EFFECTS = [
+            {id: 'rose', name: 'Mawar Merah', className: 'petal-rose', shapeClass: 'shape-rose'},
+            {id: 'sakura', name: 'Sakura Pink', className: 'petal-sakura', shapeClass: 'shape-sakura'},
+            {id: 'sunflower', name: 'Kuaci Matahari', className: 'petal-sunflower', shapeClass: 'shape-sunflower'},
+            {id: 'whiterose', name: 'Mawar Putih', className: 'petal-whiterose', shapeClass: 'shape-whiterose'},
+            {id: 'goldleaf', name: 'Daun Emas', className: 'petal-gold', shapeClass: 'shape-gold'},
+            {id: 'none', name: 'Tanpa Efek', className: '', shapeClass: 'shape-none'}
+        ];
+
+        const ASSET_FONTS = [
+            {id: 'Bodoni', name: 'Bodoni Premium', family: "'Libre Bodoni', serif"},
+            {id: 'Garamond', name: 'Klasik & Elegan', family: "'Cormorant Garamond', serif"},
+            {id: 'Dancing', name: 'Romantis Estetik', family: "'Dancing Script', cursive"},
+            {id: 'Poppins', name: 'Minimalis Modern', family: "'Inter', sans-serif"},
+            {id: 'Playfair', name: 'Playfair Luxury', family: "'Playfair Display', serif"},
+            {id: 'GreatVibes', name: 'Great Vibes (Formal)', family: "'Great Vibes', cursive"},
+            {id: 'Montserrat', name: 'Montserrat Clean', family: "'Montserrat', sans-serif"},
+            {id: 'Sacramento', name: 'Sacramento (Slim)', family: "'Sacramento', cursive"}
+        ];
+    </script>
+
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Sacramento&family=Libre+Bodoni:wght@400;700&display=swap');
+
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #faf8f6; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; position: fixed; top: 0; left: 0; }
+        
+        .bq-wrapper { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #faf8f6; z-index: 9999; overflow-y: auto; -webkit-overflow-scrolling: touch; transition: background 0.5s ease; padding: 20px 10px; box-sizing: border-box; scroll-behavior: smooth; }
+        
+        .bq-wrapper.starry-night-active { background: radial-gradient(circle at bottom, #1b2735 0%, #090a0f 100%) !important; }
+        .bq-wrapper.starry-night-active::before { content:""; position: absolute; width: 3px; height: 3px; background: transparent; box-shadow: 40px 100px #fff, 200px 80px #fff, 80px 240px #fff, 280px 120px #fff, 150px 40px #fff, 230px 290px #fff, 50px 320px #fff, 310px 200px #fff; animation: starryGlobal 4s infinite alternate; opacity: 0.8; z-index: 1; top:0; left:0; right:0; bottom:0; pointer-events:none; }
+        
+        @keyframes starryGlobal { 0% { opacity: 0.4; } 100% { opacity: 1; } }
+        
+        .bq-container { background: transparent; margin: 0 auto; width: 100%; max-width: 440px; min-height: 100%; position: relative; z-index: 10; text-align: center; box-sizing: border-box; }
+        
+        .bq-info-trigger { position: fixed; top: 25px; right: 25px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid rgba(128, 0, 32, 0.2); color: #800020; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.3s; z-index: 999999; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .bq-info-trigger:hover { background: #800020; color: #ffffff; border-color: #800020; transform: scale(1.05); }
+        
+        .bq-fullscreen-trigger-img { position: fixed; top: 25px; left: 25px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.3s ease; z-index: 999999; background: transparent; border: none; outline: none; padding: 0; box-shadow: none; }
+        .bq-fullscreen-trigger-img img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 2px 5px rgba(0,0,0,0.15)); transition: transform 0.2s; }
+        .bq-fullscreen-trigger-img:hover img { transform: scale(1.1); }
+
+        .bq-progress-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; padding: 0 5px; transition: opacity 0.3s ease; }
+        .bq-progress-step { width: 22px; height: 22px; border-radius: 50%; background: #f5f0ed; color: #baaeaa; display: flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 500; transition: all 0.4s ease; } 
+        .bq-progress-step.bq-active-step { background: #800020 !important; color: #ffffff !important; box-shadow: 0 6px 15px rgba(128,0,32,0.15); font-weight: 600; } 
+        .bq-progress-line { flex-grow: 1; height: 1px; background: #eadeb8; margin: 0 4px; opacity: 0.4; }
+        
+        .bq-section-title { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 500; letter-spacing: -0.3px; margin-bottom: 6px; text-align: left; color: #800020; }
+        .bq-subtitle { font-size: 0.78rem; color: #8a7e7a; margin-bottom: 20px; text-align: left; line-height: 1.4; font-weight: 300; }
+        
+        .bq-grid-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 30px; } 
+        .bq-item { border: 1px solid #ede5e2; border-radius: 14px; padding: 10px; cursor: pointer; background: #ffffff; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 125px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); }
+        .bq-item.bq-selected-item { border-color: #c5a059 !important; background: #fffcf7 !important; box-shadow: 0 6px 15px rgba(197, 160, 89, 0.12); }
+        .bq-item img { width: 100%; height: 80px; object-fit: contain; background: transparent; transition: transform 0.3s; } 
+        .bq-item:hover img { transform: scale(1.04); }
+        .bq-item span { font-size: 0.7rem; font-weight: 500; display: block; margin-top: auto; color: #6e625e; }
+        
+        .bq-vertical-menu-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 30px; width: 100%; }
+        .bq-category-list-row { display: flex; align-items: center; background: #ffffff; border: 1px solid #ede5e2; border-radius: 12px; padding: 14px 20px; cursor: pointer; transition: all 0.25s ease; box-sizing: border-box; text-align: left; width: 100%; box-shadow: 0 4px 10px rgba(0,0,0,0.01); }
+        .bq-category-list-row:hover { transform: translateX(4px); border-color: #800020; box-shadow: 0 6px 16px rgba(128,0,32,0.08); }
+        
+        .bq-list-letter { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 700; color: #ffffff; background: #800020; width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 16px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(128,0,32,0.15); }
+        .bq-list-name { font-size: 0.88rem; color: #4a4240; font-weight: 600; letter-spacing: 0.2px; flex-grow: 1; }
+        .bq-list-arrow { font-size: 0.85rem; color: #baaeaa; font-weight: 700; transition: color 0.2s; }
+        .bq-category-list-row:hover .bq-list-arrow { color: #800020; }
+        
+        .bq-back-category-btn { background: none; border: 1px dashed #800020; color: #800020; padding: 8px 14px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; cursor: pointer; display: inline-block; margin-bottom: 15px; transition: all 0.2s; }
+        .bq-back-category-btn:hover { background: #800020; color: #ffffff; }
+
+        .bq-color-preview { width: 100%; height: 48px; border-radius: 10px; margin-bottom: 2px; border: 1px solid rgba(0,0,0,0.03); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #fbfbfb; }
+        .preview-lined { background-image: linear-gradient(rgba(0,0,0,0.06) 1px, transparent 1px) !important; background-size: 100% 24px !important; }
+        
+        .shape-icon-container { width: 24px; height: 24px; display: inline-block; position: relative; }
+        .shape-rose { background: #b3002d; border-radius: 150% 0 150% 40%; transform: rotate(-45deg); width: 100%; height: 100%; }
+        .shape-sakura { background: #ffb7c5; border-radius: 150% 10% 150% 40%; transform: rotate(-30deg); box-shadow: inset -1px 1px 2px rgba(230,130,150,0.4); width: 100%; height: 100%; } 
+        .shape-sunflower { background: #ffd700; border-radius: 20% 80%; border: 1px solid #b8860b; width: 100%; height: 100%; } 
+        .shape-whiterose { background: #ffffff; border-radius: 150% 0 150% 40%; transform: rotate(-45deg); border: 1px solid #ddd; width: 100%; height: 100%; }
+        .shape-gold { background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728); border-radius: 40% 80%; width: 100%; height: 100%; } 
+        .shape-none { width: 16px; height: 2px; background: #999; transform: rotate(45deg); position: relative; top: 11px; margin: 0 auto; }
+        .shape-none::after { content:""; position: absolute; width: 16px; height: 2px; background: #999; transform: rotate(-90deg); top: 0; left: 0; }
+        
+        .bq-input-field, .bq-textarea-field, .bq-select-field { width: 100%; padding: 14px; border: 1px solid #ede5e2; border-radius: 12px; margin-bottom: 12px; font-size: 0.82rem; box-sizing: border-box; background: #ffffff; outline: none; font-family: inherit; box-shadow: 0 4px 10px rgba(0,0,0,0.01); }
+        .bq-input-field:focus, .bq-textarea-field:focus, .bq-select-field:focus { border-color: #800020; background: #ffffff; } 
+        .bq-textarea-field { height: 90px; resize: none; }
+
+        .bq-photo-link-box { background: #fffcf7; border: 1px dashed #c5a059; border-radius: 14px; padding: 14px; margin-bottom: 14px; text-align: left; box-sizing: border-box; }
+        .bq-photo-prompt-title { font-size: 0.84rem; font-weight: 700; color: #800020; margin: 0 0 2px 0; }
+        .bq-photo-prompt-sub { font-size: 0.76rem; color: #6e625e; margin: 0 0 10px 0; }
+        .bq-file-picker-row { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+        .bq-file-input { width: 100%; font-size: 0.75rem; color: #524744; background: #ffffff; border: 1px solid #ede5e2; border-radius: 10px; padding: 8px; box-sizing: border-box; }
+        .bq-blob-preview-box { display: flex; align-items: center; gap: 10px; background: #ffffff; border: 1px solid #ede5e2; border-radius: 10px; padding: 8px; margin-bottom: 10px; }
+        .bq-blob-preview-box img { width: 46px; height: 46px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+        .bq-photo-link-box .bq-input-field { margin-bottom: 0; }
+
+        .bq-shortener-box { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(0,0,0,0.12); }
+        .bq-wrapper.starry-night-active .bq-shortener-box { border-top-color: rgba(255,255,255,0.2); }
+        .bq-shortener-label { font-size: 0.74rem; font-weight: 600; margin: 0 0 8px 0; }
+        .bq-shortener-grid { display: flex; flex-direction: column; gap: 7px; }
+        .bq-shortener-link-btn { display: block; text-align: center; text-decoration: none; background: #c5a059; color: #ffffff; padding: 9px 12px; border-radius: 20px; font-size: 0.76rem; font-weight: 600; box-shadow: 0 3px 10px rgba(197, 160, 89, 0.25); transition: all 0.25s; }
+        .bq-shortener-link-btn:hover { background: #b38728; transform: translateY(-1px); }
+        
+        .bq-nav-buttons { display: flex; justify-content: space-between; gap: 12px; margin-top: 25px; margin-bottom: 30px; }
+        .bq-btn { padding: 12px 24px; border: none; border-radius: 50px; font-weight: 500; cursor: pointer; font-size: 0.82rem; transition: all 0.3s ease; box-sizing: border-box; }
+        .bq-back-btn { background: #ffffff; color: #7a6e6a; width: 48%; border: 1px solid #ede5e2; } 
+        .bq-next-btn { background: #800020; color: #ffffff; width: 48%; box-shadow: 0 4px 12px rgba(128, 0, 32, 0.12); }
+        .bq-finish-btn { background: #800020; color: #ffffff; width: 100%; padding: 14px; font-size: 0.88rem; border-radius: 50px; border: none; font-weight: 500; cursor: pointer; box-shadow: 0 6px 20px rgba(128, 0, 32, 0.15); margin-top: 10px; }
+        
+        .bq-gift-showcase-box { width: 380px !important; max-width: 380px !important; background: transparent; margin: 0 auto !important; box-sizing: border-box; padding: 14px 10px 18px 10px; position: relative; display: flex !important; flex-direction: column; align-items: center; }
+        .bq-live-canvas { width: 360px !important; height: 280px !important; position: relative; display: flex !important; justify-content: center !important; align-items: flex-end !important; background: transparent; overflow: hidden; box-sizing: border-box; margin: 0 auto; padding: 0; border-radius: 14px; }
+        
+        .bq-layer-element { display: block !important; width: 220px !important; height: 240px !important; max-width: 220px !important; max-height: 240px !important; object-fit: contain !important; z-index: 10; position: relative; margin: 0 auto !important; bottom: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); -webkit-filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); image-rendering: -webkit-optimize-contrast; opacity: 0; transform: scale(0.85) translateY(20px); transition: opacity 1.2s cubic-bezier(0.34, 1.56, 0.64, 1), transform 1.2s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .bq-layer-element.pop-hd-animation { opacity: 1 !important; transform: scale(1) translateY(0) !important; }
+        .bq-gift-showcase-box.capturing-symmetrical .bq-layer-element { opacity: 1 !important; transform: none !important; transition: none !important; }
+        .bq-gift-showcase-box.capturing-symmetrical .bq-polaroid-frame { transform: none !important; transition: none !important; }
+        
+        .canvas-starry { background: radial-gradient(circle at bottom, #1b2735 0%, #090a0f 100%) !important; }
+        .canvas-starry::before { content:""; position: absolute; width: 3px; height: 3px; background: transparent; box-shadow: 40px 100px #fff, 200px 80px #fff, 80px 240px #fff, 280px 120px #fff, 150px 40px #fff; animation: starryAnim 4s infinite alternate; opacity: 0.7; top: 0; left: 0; right: 0; bottom: 0; pointer-events: none; }
+        
+        @keyframes starryAnim { 0% { opacity: 0.4; } 100% { opacity: 0.9; } }
+        
+        .bq-canvas-watermark { position: absolute; top: 12px; right: 14px; font-size: 0.62rem; color: rgba(255, 255, 255, 0.55); font-weight: 600; z-index: 90; pointer-events: none; letter-spacing: 0.5px;}
+        .bq-petals-container { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; overflow: hidden; contain: strict; will-change: transform; }
+        .bq-petal { position: absolute; opacity: 0.8; animation: flyPetal linear infinite; will-change: transform; }
+        
+        .petal-rose { background: #b3002d; border-radius: 150% 0 150% 40%; } 
+        .petal-sakura { background: #ffb7c5; border-radius: 150% 10% 150% 40%; box-shadow: inset 2px 2px 4px rgba(230,130,150,0.3); } 
+        .petal-sunflower { background: #ffd700; border-radius: 20% 80%; border: 1px solid #b8860b; }
+        .petal-whiterose { background: #ffffff; border-radius: 150% 0 150% 40%; box-shadow: inset 0 0 4px rgba(0,0,0,0.1); }
+        .petal-gold { background: linear-gradient(135deg, #bf953f, #fcf6ba, #b38728); border-radius: 40% 80%; }
+        
+        .lined-card-style { background-image: linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px) !important; background-size: 100% 24px !important; line-height: 24px !important; }
+        
+        .bq-content-split-layout { display: flex; align-items: flex-start; justify-content: center; gap: 10px; width: 360px !important; margin: 16px auto 0 auto !important; box-sizing: border-box; position: relative; z-index: 20; }
+        
+        .bq-polaroid-frame { width: 112px; height: 136px; background: #ffffff; padding: 7px 7px 20px 7px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); border: 1px solid rgba(0,0,0,0.04); border-radius: 4px; transform: rotate(-2deg); transition: transform 0.5s ease; flex-shrink: 0; display: none; box-sizing: border-box; overflow: hidden; }
+        .bq-polaroid-frame img { width: 98px !important; height: 98px !important; max-width: 98px !important; max-height: 98px !important; object-fit: cover !important; border-radius: 2px; background: #fafafa; display: block; margin: 0 auto; }
+        
+        .bq-letter-card-display { flex: 1; min-width: 0; padding: 18px 15px; text-align: left; box-sizing: border-box; height: auto !important; min-height: min-content; border-radius: 16px; box-shadow: 0 12px 35px rgba(0,0,0,0.12); border: 1px solid rgba(255,255,255,0.25); overflow: hidden; margin: 0 !important; }
+        
+        .display-to-class { font-weight: 600; font-size: 0.9rem; margin-bottom: 10px; min-height: 18px; }
+        .display-msg-class { font-size: 0.8rem; line-height: 24px; margin-bottom: 12px; white-space: pre-wrap; word-break: break-word; }
+        .display-from-class { text-align: right; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; opacity: 0.8; margin-top: 8px; min-height: 14px; }
+        
+        .is-typing-active::after { content: '|'; animation: blinkCursor 0.8s infinite; color: inherit; margin-left: 2px; } 
+        @keyframes blinkCursor { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        
+        .bq-step-content { opacity: 1; transition: opacity 0.5s ease-in-out; }
+        .smooth-reveal-block { opacity: 0; transform: translateY(15px); transition: opacity 0.8s ease, transform 0.8s ease; } 
+        .smooth-reveal-block.visible { opacity: 1; transform: translateY(0); }
+        
+        .bq-share-section { margin-top: 12px; padding: 14px; border-radius: 14px; color: #4a4240; text-align: left; background: rgba(255,255,255,0.92); box-shadow: 0 6px 18px rgba(0,0,0,0.06); width: 100%; box-sizing: border-box; } 
+        .bq-wrapper.starry-night-active .bq-share-section { background: rgba(20, 28, 40, 0.92); color: #ffffff; }
+        .bq-wrapper.starry-night-active .bq-share-section p { color: #ffd700 !important; }
+
+        .bq-hidden { display: none !important; }
+        .bq-invisible-toggle { opacity: 0 !important; pointer-events: none !important; transition: opacity 0.3s ease !important; }
+        
+        .bq-text-link-menu, #sub-action-buttons-group { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            gap: 12px; 
+            margin-top: 20px; 
+            width: 100%; 
+            text-align: center; 
+            padding-bottom: 35px; 
+            background: transparent !important; 
+            box-shadow: none !important; 
+            border: none !important; 
+        }
+        
+        .bq-minimal-link { font-size: 0.85rem; font-weight: 600; width: 100%; max-width: 320px; padding: 13px 20px; border-radius: 50px; cursor: pointer; border: none; font-family: inherit; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); box-sizing: border-box; display: inline-block; text-align: center; text-decoration: none !important; }
+        
+        .bq-minimal-link.link-save-style { background: #800020 !important; color: #ffffff !important; box-shadow: 0 6px 20px rgba(128, 0, 32, 0.25); }
+        .bq-minimal-link.link-save-style:hover { background: #b3002d !important; transform: translateY(-2px); }
+
+        .bq-minimal-link.link-img-style { background: #c5a059 !important; color: #ffffff !important; box-shadow: 0 6px 18px rgba(197, 160, 89, 0.28); }
+        .bq-minimal-link.link-img-style:hover { background: #b38728 !important; transform: translateY(-2px); }
+
+        .bq-minimal-link.link-gif-style { background: #9e2a47 !important; color: #ffffff !important; box-shadow: 0 6px 18px rgba(158, 42, 71, 0.25); }
+        .bq-minimal-link.link-gif-style:hover { background: #800020 !important; transform: translateY(-2px); }
+        
+        .bq-minimal-link.link-back-style { background: rgba(255, 255, 255, 0.85) !important; color: #7a6e6a !important; border: 1px solid #ede5e2 !important; }
+        .bq-minimal-link.link-back-style:hover { background: #ffffff !important; color: #800020 !important; border-color: #800020 !important; }
+        
+        .bq-modal-profile-btn { display: block; text-align: center; text-decoration: none; background: #c5a059; color: #ffffff; padding: 12px; border-radius: 25px; font-size: 0.85rem; font-weight: 600; box-shadow: 0 4px 12px rgba(197, 160, 89, 0.3); transition: all 0.3s; margin: 15px 22px 5px 22px; border: 1px solid rgba(0,0,0,0.05); }
+
+        .bq-modal-overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(46, 39, 37, 0.55); display: flex; justify-content: center; align-items: center; z-index: 10005; opacity: 0; visibility: hidden; transition: all 0.35s ease; backdrop-filter: blur(4px); padding: 15px; box-sizing: border-box; }
+        .bq-modal-overlay.active { opacity: 1; visibility: visible; }
+        
+        .bq-modal-card { background: #ffffff; width: 92%; max-width: 360px; border-radius: 20px; padding: 0 0 22px 0; box-shadow: 0 20px 50px rgba(0,0,0,0.2); border: 2px solid #800020; position: relative; box-sizing: border-box; overflow: hidden; pointer-events: auto; }
+        .bq-modal-title { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: #ffffff; background: #800020; font-weight: 600; padding: 15px; margin: 0 0 18px 0; text-align: center; position: relative; }
+        .bq-modal-close { position: absolute; top: 50%; transform: translateY(-50%); right: 16px; font-size: 1.5rem; cursor: pointer; color: #ffffff; opacity: 0.85; padding: 4px; line-height: 1; }
+        .bq-modal-narrative { font-size: 0.84rem; color: #524744; line-height: 1.6; text-align: justify; margin: 0 22px 15px 22px; font-weight: 300; }
+        
+        .bq-social-group { display: flex; justify-content: center; gap: 16px; margin-top: 15px; border-top: 1px dashed rgba(0,0,0,0.08); padding-top: 15px; }
+        .bq-social-link { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: #ffffff; border: 1px solid #ede5e2; }
+        .bq-social-link img { width: 22px; height: 22px; object-fit: contain; }
+
+        .bq-copy-box-row { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+        .bq-copy-url-input { flex: 1; padding: 9px 10px; font-size: 0.72rem; border-radius: 8px; border: 1px solid #dcd2ce; background: #faf8f6; color: #333; outline: none; }
+        .bq-copy-mini-btn { padding: 9px 12px; font-size: 0.72rem; font-weight: 600; border-radius: 8px; border: none; background: #800020; color: #fff; cursor: pointer; white-space: nowrap; }
+
+        @keyframes flyPetal {
+            0% { transform: translateY(-30px) translateX(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.85; } 
+            90% { opacity: 0.85; }
+            100% { transform: translateY(320px) translateX(var(--sway-x, 0px)) rotate(var(--rot-deg, 360deg)); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="bq-wrapper" id="global-wrapper">
+    <div class="bq-info-trigger" id="info-trigger-btn" onclick="toggleInfoModal(true)">!</div>
+    
+    <button type="button" class="bq-fullscreen-trigger-img bq-hidden" id="fullscreen-toggle-btn" onclick="toggleModeFullScreenKarya()">
+        <img id="fullscreen-icon-img" src="" alt="Toggle View">
+    </button>
+    
+    <div id="info-modal" class="bq-modal-overlay" onclick="toggleInfoModal(false)">
+        <div class="bq-modal-card" onclick="event.stopPropagation()">
+            <div class="bq-modal-title">
+                Tentang DailyGift
+                <span class="bq-modal-close" onclick="toggleInfoModal(false)">&times;</span>
+            </div>
+            <div class="bq-modal-narrative">
+                <p>Halo! Saya pembuat platform Bouquet digital ini. Website ini dibuat agar Kamu dapat merangkai ungkapan cinta secara virtual/online dengan tampilan yang elegan, rapi, dan penuh makna.</p>
+                <p>Semoga karya ini dapat menjadi wadah yang indah untuk menyampaikan perasaan Anda. Terima kasih telah berkunjung ! @itsramor</p>
+            </div>
+            <a id="modal-link-profil" href="#" target="_blank" class="bq-modal-profile-btn">Kunjungi Profil Author</a>
+            <div class="bq-social-group">
+                <a id="modal-link-saweria" href="#" target="_blank" class="bq-social-link" title="Dukungan Saweria"><img id="icon-img-saweria" src="" alt="Saweria"></a> 
+                <a id="modal-link-instagram" href="#" target="_blank" class="bq-social-link" title="Instagram"><img id="icon-img-instagram" src="" alt="Instagram"></a>
+                <a id="modal-link-youtube" href="#" target="_blank" class="bq-social-link" title="Channel YouTube"><img id="icon-img-youtube" src="" alt="YouTube"></a> 
+            </div>
+        </div>
+    </div>
+
+    <div id="save-image-modal" class="bq-modal-overlay" onclick="closeSaveImageModal()">
+        <div class="bq-modal-card" onclick="event.stopPropagation()" style="max-width: 370px;">
+            <div class="bq-modal-title" id="save-modal-title">
+                <span>Simpan Gambar Bouquet</span>
+                <span class="bq-modal-close" onclick="closeSaveImageModal()">&times;</span>
+            </div>
+            <div style="padding: 0 18px; text-align: center;">
+                <p style="font-size: 0.78rem; color: #524744; margin: 0 0 12px 0;">Tekan dan tahan hasil di bawah ini lalu pilih <b>Simpan Gambar</b>:</p>
+                <img id="modal-generated-image" src="" alt="Hasil Bouquet" style="width: 100%; max-height: 420px; object-fit: contain; border-radius: 12px; border: 1px solid #ede5e2;">
+            </div>
+        </div>
+    </div>
+
+    <div class="bq-container" id="bq-main-container">
+        <div class="bq-progress-bar" id="bq-global-progress">
+            <div class="bq-progress-step bq-active-step" id="p-1">1</div> 
+            <div class="bq-progress-line"></div>
+            <div class="bq-progress-step" id="p-2">2</div>
+            <div class="bq-progress-line"></div>
+            <div class="bq-progress-step" id="p-3">3</div>
+            <div class="bq-progress-line"></div>
+            <div class="bq-progress-step" id="p-4">4</div>
+            <div class="bq-progress-line"></div>
+            <div class="bq-progress-step" id="p-5">5</div>
+            <div class="bq-progress-line"></div>
+            <div class="bq-progress-step" id="p-6">6</div>
+        </div>
+
+        <div id="creator-view">
+            <div id="step-1" class="bq-step-content">
+                <h2 class="bq-section-title">Pilih Bunga Bouquet pilihanmu</h2>
+                <p class="bq-subtitle" id="step-1-instruction">Silakan tentukan menu daftar kategori Bouquet bunga terlebih dahulu.</p>
+                
+                <div class="bq-vertical-menu-list" id="category-menu-grid">
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('A')">
+                        <div class="bq-list-letter">A</div>
+                        <div class="bq-list-name">Koleksi Bunga Matahari</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('B')">
+                        <div class="bq-list-letter">B</div>
+                        <div class="bq-list-name">Koleksi Bunga Rose</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('C')">
+                        <div class="bq-list-letter">C</div>
+                        <div class="bq-list-name">Koleksi Bunga Tulip</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('D')">
+                        <div class="bq-list-letter">D</div>
+                        <div class="bq-list-name">Koleksi Bunga Lily</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('E')">
+                        <div class="bq-list-letter">E</div>
+                        <div class="bq-list-name">Koleksi Bunga Campuran</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                    <div class="bq-category-list-row" onclick="bukaSubMenuBunga('F')">
+                        <div class="bq-list-letter">F</div>
+                        <div class="bq-list-name">Koleksi Bunga Khusus</div>
+                        <div class="bq-list-arrow">➔</div>
+                    </div>
+                </div>
+                
+                <div id="sub-menu-flowers-container" class="bq-hidden" style="text-align: left;">
+                    <button type="button" class="bq-back-category-btn" onclick="kembaliKeMenuUtamaKategori()">← Kembali ke Daftar Menu</button>
+                    <div class="bq-grid-options" id="bouquet-options"></div>
+                </div>
+                
+                <div class="bq-nav-buttons" style="justify-content: flex-end;">
+                    <button type="button" class="bq-btn bq-next-btn" onclick="showStep(2)">Lanjut</button>
+                </div>
+            </div>
+
+            <div id="step-2" class="bq-step-content bq-hidden"> 
+                <h2 class="bq-section-title">Pilih Kertas Surat</h2>
+                <p class="bq-subtitle">Tentukan latar belakang kartu kertas ucapan yang elegan.</p>
+                <div class="bq-grid-options" id="paper-options"></div> 
+                <div class="bq-nav-buttons">
+                    <button type="button" class="bq-btn bq-back-btn" onclick="showStep(1)">Kembali</button>
+                    <button type="button" class="bq-btn bq-next-btn" onclick="showStep(3)">Lanjut</button>
+                </div>
+            </div>
+
+            <div id="step-3" class="bq-step-content bq-hidden">
+                <h2 class="bq-section-title">Tulis Pesan</h2>
+                <p class="bq-subtitle">Ungkapkan kata-kata indah yang ingin disampaikan.</p>
+                <input type="text" id="input-to" class="bq-input-field" placeholder="untuk: Nama Penerima"/>
+                <textarea id="input-message" class="bq-textarea-field" placeholder="Tuliskan pesan manis di sini..."></textarea>
+                <input type="text" id="input-from" class="bq-input-field" placeholder="Dari: Nama Pengirim"/>
+
+                <div class="bq-photo-link-box">
+                    <p class="bq-photo-prompt-title">UNGGAH GAMBAR UNTUK MENJADI LINK</p>
+                    <p class="bq-photo-prompt-sub">Pilih gambar untuk membuat link otomatis</p>
+
+                    <div class="bq-file-picker-row">
+                        <input type="file" id="input-photo-file" class="bq-file-input" accept="image/*" onchange="ubahGambarKeBlobLink(this)"/>
+                    </div>
+
+                    <div id="blob-converter-preview" class="bq-blob-preview-box bq-hidden">
+                        <img id="blob-converter-thumb" src="" alt="Preview Foto">
+                        <div style="flex:1; min-width:0;">
+                            <div id="blob-converter-name" style="font-size:0.72rem; font-weight:600; color:#524744; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;"></div>
+                            <div style="font-size:0.66rem; color:#8a7e7a;">Link blob otomatis terpasang ke kolom di bawah</div>
+                        </div>
+                    </div>
+
+                    <input type="text" id="input-photo-url" class="bq-input-field" placeholder="Tempel link foto di sini (blob:https://... atau https://...)" oninput="syncPhotoUrlInput(this.value)"/>
+                    <div id="photo-url-status" style="font-size:0.7rem;margin-top:6px;line-height:1.3;"></div>
+                </div>
+
+                <p class="bq-subtitle" style="margin-bottom: 6px; margin-top: 10px; font-weight: 500;">Pilih Gaya Huruf Kartu:</p> 
+                <select id="input-font" class="bq-select-field">
+                    <option value="Garamond">Klasik &amp; Elegan (Garamond)</option>
+                    <option value="Caveat">Tulisan Tangan Casual (Caveat)</option> 
+                    <option value="Dancing">Romantis / Estetik (Dancing Script)</option>
+                    <option value="Poppins">Minimalis Modern (Poppins)</option>
+                    <option value="Playfair">Playfair Luxury</option> 
+                    <option value="GreatVibes">Great Vibes (Formal)</option>
+                    <option value="Montserrat">Montserrat Clean</option>
+                    <option value="Sacramento">Sacramento Elegant</option> 
+                </select>
+                <div class="bq-nav-buttons">
+                    <button type="button" class="bq-btn bq-back-btn" onclick="showStep(2)">Kembali</button>
+                    <button type="button" class="bq-btn bq-next-btn" onclick="showStep(4)">Lanjut</button>
+                </div>
+            </div>
+
+            <div id="step-4" class="bq-step-content bq-hidden">
+                <h2 class="bq-section-title">Pilih Warna Kanvas</h2>
+                <p class="bq-subtitle">Pilih warna latar belakang atau suasana malam untuk rumah Bouquet.</p>
+                <div class="bq-grid-options" id="bg-options"></div> 
+                <div class="bq-nav-buttons">
+                    <button type="button" class="bq-btn bq-back-btn" onclick="showStep(3)">Kembali</button> 
+                    <button type="button" class="bq-btn bq-next-btn" onclick="showStep(5)">Lanjut →</button>
+                </div>
+            </div>
+
+            <div id="step-5" class="bq-step-content bq-hidden">
+                <h2 class="bq-section-title">Pilih Efek Hujan Kelopak Bunga</h2>
+                <p class="bq-subtitle">Pilih jenis efek kelopak gugur premium di sekelilingnya (Varian Visual).</p>
+                <div class="bq-grid-options" id="effect-options"></div>
+                <div class="bq-nav-buttons">
+                    <button type="button" class="bq-btn bq-back-btn" onclick="showStep(4)">Kembali</button>
+                    <button type="button" class="bq-btn bq-next-btn" onclick="jalankanPratinjau()">Lanjut</button>
+                </div>
+            </div>
+
+            <div id="step-6" class="bq-step-content bq-hidden">
+                <div class="bq-gift-showcase-box" id="capture-creator-target" style="border-radius: 16px;">
+                    <div class="bq-live-canvas" id="creator-preview-canvas">
+                        <div class="bq-petals-container" id="creator-petals"></div>
+                        <img src="" class="bq-layer-element" id="creator-bouquet-img" alt="Bouquet" crossorigin="anonymous">
+                    </div>
+                    <div class="bq-canvas-watermark">@DailyGift</div>
+                
+                    <div class="bq-content-split-layout">
+                        <div class="bq-polaroid-frame" id="creator-photo-frame">
+                            <img src="" id="creator-photo-preview" alt="Foto custom">
+                        </div>
+                        <div id="preview-letter-card" class="bq-letter-card-display">
+                            <div id="preview-display-to" class="display-to-class"></div>
+                            <div id="preview-display-msg" class="display-msg-class"></div>
+                            <div id="preview-display-from" class="display-from-class"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="final-action-block" class="smooth-reveal-block bq-text-link-menu" style="max-width: 350px; margin: 0 auto;">
+                    <div id="sub-action-buttons-group">
+                        <button type="button" id="btn-generate-link" class="bq-minimal-link link-save-style" onclick="buildAndGenerateLink()">Buat &amp; Salin Tautan</button>
+                        <button type="button" class="bq-minimal-link link-img-style" onclick="simpanGambarKarya('creator')">Simpan Sebagai Gambar </button>
+                        <button type="button" id="btn-download-gif-creator" class="bq-minimal-link link-gif-style" onclick="simpanGifKarya('creator')">Simpan Sebagai GIF</button>
+                        <button type="button" class="bq-minimal-link link-back-style" onclick="kembaliDariLangkah6()">← Kembali Edit Karya</button>
+                        
+                        <div id="share-output" class="bq-share-section bq-hidden">
+                            <p id="copy-status-text" style="font-weight:700; margin:0 0 6px 0; color:#800020; font-size:0.82rem;">✔ TAUTAN SIAP DIBAGIKAN</p>
+                            <div class="bq-copy-box-row">
+                                <input type="text" id="link-text-input" class="bq-copy-url-input" readonly onclick="this.select()">
+                                <button type="button" id="btn-salin-merah" class="bq-copy-mini-btn" onclick="salinTautanManual()">Salin</button>
+                            </div>
+
+                            <div class="bq-shortener-box">
+                                <p class="bq-shortener-label">Ingin link lebih pendek? Salin tautan di atas lalu buka salah satu web pemendek:</p>
+                                <div class="bq-shortener-grid">
+                                    <a id="shortener-link-1" href="#" target="_blank" rel="noopener noreferrer" class="bq-shortener-link-btn">1. Pendekkan di Short-Link.me</a>
+                                    <a id="shortener-link-2" href="#" target="_blank" rel="noopener noreferrer" class="bq-shortener-link-btn">2. Pendekkan di L8.nu</a>
+                                    <a id="shortener-link-3" href="#" target="_blank" rel="noopener noreferrer" class="bq-shortener-link-btn">3. Pendekkan di PicSee</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="receiver-view" class="bq-hidden">
+            <div style="width: 100%; display: flex; justify-content: center; align-items: center; box-sizing: border-box;">
+                <div class="bq-gift-showcase-box" id="capture-receiver-target" style="border-radius: 16px; overflow: hidden;"> 
+                    <div class="bq-live-canvas" id="canvas-view">
+                        <div class="bq-petals-container" id="receiver-petals"></div>
+                        <img src="" class="bq-layer-element" id="receiver-bouquet-img" alt="Bouquet" crossorigin="anonymous">
+                        <div class="bq-canvas-watermark">DailyGift_@itsramor</div>
+                    </div>
+                    
+                    <div class="bq-content-split-layout">
+                        <div class="bq-polaroid-frame" id="receiver-photo-frame">
+                            <img src="" id="receiver-photo-preview" alt="Foto Ucapan">
+                        </div>
+                        <div id="letter-card" class="bq-letter-card-display">
+                            <div id="display-to" class="display-to-class"></div> 
+                            <div id="display-msg" class="display-msg-class"></div>
+                            <div id="display-from" class="display-from-class"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="receiver-action-block" style="width: 100%; max-width: 350px; margin: 20px auto 0 auto; padding-bottom: 50px; box-sizing: border-box;">
+                <button type="button" class="bq-btn bq-finish-btn" style="background: #c5a059; margin-bottom: 10px; width: 100%;" onclick="simpanGambarKarya('receiver')">Simpan Sebagai Gambar (9:16)</button>
+                <button type="button" id="btn-download-gif-receiver" class="bq-btn bq-finish-btn" style="background: #9e2a47; margin-bottom: 12px; width: 100%;" onclick="simpanGifKarya('receiver')">Simpan Sebagai GIF HD (9:16)</button>
+                <button type="button" class="bq-btn bq-finish-btn" style="background: rgba(255,255,255,0.9); color: #800020; border: 1px solid #800020; width: 100%;" onclick="resetToHome()">Buat Bouquet custom Sendiri</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script type="text/javascript">
+    let userSelection = { bouquet: 'Matahari 1', paper: 'Classic', to: '', msg: '', from: '', bg: 'Maroon', fx: 'rose', font: 'Garamond', userPhoto: '' };
+    let activePetalsInterval = null;
+    let typingTimeout1 = null, typingTimeout2 = null, typingTimeout3 = null;
+    let currentBgHexValue = '#800020';
+    let isCurrentBgStarry = false;
+    let isFullScreenModeOn = false;
+    let generatedBlobUrl = null;
+
+    function pasangSemuaLinkKonfigurasi() {
+        if (document.getElementById('modal-link-profil')) document.getElementById('modal-link-profil').href = LINK_PROFIL.author;
+        if (document.getElementById('modal-link-saweria')) document.getElementById('modal-link-saweria').href = LINK_SOSMED.saweria;
+        if (document.getElementById('modal-link-instagram')) document.getElementById('modal-link-instagram').href = LINK_SOSMED.instagram;
+        if (document.getElementById('modal-link-youtube')) document.getElementById('modal-link-youtube').href = LINK_SOSMED.youtube;
+
+        if (document.getElementById('fullscreen-icon-img')) document.getElementById('fullscreen-icon-img').src = LINK_ICON.fullscreenToggle;
+        if (document.getElementById('icon-img-saweria')) document.getElementById('icon-img-saweria').src = LINK_ICON.saweria;
+        if (document.getElementById('icon-img-instagram')) document.getElementById('icon-img-instagram').src = LINK_ICON.instagram;
+        if (document.getElementById('icon-img-youtube')) document.getElementById('icon-img-youtube').src = LINK_ICON.youtube;
+
+        if (document.getElementById('shortener-link-1')) document.getElementById('shortener-link-1').href = LINK_SHORTENER.shortLinkMe;
+        if (document.getElementById('shortener-link-2')) document.getElementById('shortener-link-2').href = LINK_SHORTENER.l8Nu;
+        if (document.getElementById('shortener-link-3')) document.getElementById('shortener-link-3').href = LINK_SHORTENER.picSee;
+    }
+
+    window.onload = function() {
+        pasangSemuaLinkKonfigurasi();
+        
+        const inTo = document.getElementById('input-to');
+        const inMsg = document.getElementById('input-message');
+        const inFrom = document.getElementById('input-from');
+        const inPhotoUrl = document.getElementById('input-photo-url');
+        const inFont = document.getElementById('input-font');
+
+        if (inTo) inTo.addEventListener('input', (e) => userSelection.to = e.target.value);
+        if (inMsg) inMsg.addEventListener('input', (e) => userSelection.msg = e.target.value); 
+        if (inFrom) inFrom.addEventListener('input', (e) => userSelection.from = e.target.value);
+        if (inPhotoUrl) inPhotoUrl.addEventListener('input', (e) => syncPhotoUrlInput(e.target.value));
+        if (inFont) inFont.addEventListener('change', (e) => userSelection.font = e.target.value);
+        
+        periksaParameterUrl();
+        
+        const urlParams = new URLSearchParams(window.location.search);
+        if (!urlParams.get('gift') && !urlParams.get('g')) {
+            if (document.getElementById('creator-bouquet-img')) {
+                document.getElementById('creator-bouquet-img').src = ASSET_BOUQUETS['A'].items[0].img;
+            }
+            kembaliKeMenuUtamaKategori();
+            initOptions('paper-options', ASSET_PAPERS, 'paper', true);
+            initOptions('bg-options', ASSET_BACKGROUNDS, 'bg', false, true); 
+            initOptions('effect-options', ASSET_EFFECTS, 'fx', false, false, true);
+        }
+    };
+
+    function ubahGambarKeBlobLink(fileInput) {
+        const file = fileInput && fileInput.files && fileInput.files[0];
+        if (!file) return;
+
+        if (generatedBlobUrl) {
+            URL.revokeObjectURL(generatedBlobUrl);
+        }
+
+        const blobLink = URL.createObjectURL(file);
+        generatedBlobUrl = blobLink;
+
+        const inputEl = document.getElementById('input-photo-url');
+        const previewBox = document.getElementById('blob-converter-preview');
+        const thumbImg = document.getElementById('blob-converter-thumb');
+        const nameEl = document.getElementById('blob-converter-name');
+
+        if (inputEl) {
+            inputEl.value = blobLink;
+        }
+        if (thumbImg) {
+            thumbImg.src = blobLink;
+        }
+        if (nameEl) {
+            nameEl.innerText = file.name;
+        }
+        if (previewBox) {
+            previewBox.classList.remove('bq-hidden');
+        }
+
+        syncPhotoUrlInput(blobLink);
+    }
+
+    function syncPhotoUrlInput(rawVal) {
+        const trimmed = (rawVal || '').trim();
+        userSelection.userPhoto = trimmed;
+        const statusEl = document.getElementById('photo-url-status');
+        if (!statusEl) return;
+
+        if (!trimmed) {
+            statusEl.innerText = '';
+            return;
+        }
+        if (!/^(blob:)?https?:\/\//i.test(trimmed)) {
+            statusEl.style.color = '#b3002d';
+            statusEl.innerText = '⚠ Link harus diawali blob:https://, http://, atau https://';
+            return;
+        }
+        if (/^blob:/i.test(trimmed)) {
+            statusEl.style.color = '#800020';
+            statusEl.innerText = 'Unggahan poto menjadi link berhasil di jalankan';
+            return;
+        }
+        statusEl.style.color = '#5a4a3a';
+        statusEl.innerText = ' Link tersimpan.';
+    }
+
+    function applyPhotoFrame(frameId, imgId, photoUrl) {
+        const frameEl = document.getElementById(frameId);
+        const imgEl = document.getElementById(imgId);
+        if (!frameEl || !imgEl) return;
+
+        const cleanUrl = (photoUrl || '').trim();
+        if (!cleanUrl) {
+            frameEl.style.display = 'none';
+            imgEl.removeAttribute('src');
+            return;
+        }
+
+        frameEl.style.display = 'block';
+        imgEl.style.opacity = '1';
+
+        let triedWithoutCors = false;
+        imgEl.removeAttribute('crossOrigin');
+
+        imgEl.onerror = function() {
+            if (!triedWithoutCors) {
+                triedWithoutCors = true;
+                imgEl.removeAttribute('crossOrigin');
+                imgEl.src = cleanUrl;
+                return;
+            }
+            imgEl.style.display = 'none';
+            if (!frameEl.querySelector('.bq-img-fallback-note')) {
+                const note = document.createElement('div');
+                note.className = 'bq-img-fallback-note';
+                note.style.cssText = 'font-size:0.62rem;color:#800020;text-align:center;padding:8px 2px;line-height:1.25;';
+                note.innerText = 'Foto tidak dapat dimuat (link blob kedaluwarsa / bukan gambar)';
+                frameEl.appendChild(note);
+            }
+        };
+
+        imgEl.onload = function() {
+            imgEl.style.display = 'block';
+            const oldNote = frameEl.querySelector('.bq-img-fallback-note');
+            if (oldNote) oldNote.remove();
+        };
+
+        imgEl.src = cleanUrl;
+    }
+
+    function toggleModeFullScreenKarya() {
+        const menuUtamaGroup = document.getElementById('sub-action-buttons-group');
+        const barProgressGlobal = document.getElementById('bq-global-progress');
+        const tombolInfoBq = document.getElementById('info-trigger-btn');
+
+        isFullScreenModeOn = !isFullScreenModeOn;
+        [menuUtamaGroup, barProgressGlobal, tombolInfoBq].forEach(el => {
+            if (!el) return;
+            if (isFullScreenModeOn) el.classList.add('bq-invisible-toggle');
+            else el.classList.remove('bq-invisible-toggle');
+        });
+    }
+
+    function bukaSubMenuBunga(koleksiId) {
+        document.getElementById('category-menu-grid').classList.add('bq-hidden');
+        document.getElementById('sub-menu-flowers-container').classList.remove('bq-hidden');
+        const dataKategori = ASSET_BOUQUETS[koleksiId];
+        document.getElementById('step-1-instruction').innerText = `Daftar Varian: ${dataKategori.name}`;
+        initOptions('bouquet-options', dataKategori.items, 'bouquet', false, false, false, {collId: koleksiId});
+    }
+
+    function kembaliKeMenuUtamaKategori() {
+        document.getElementById('sub-menu-flowers-container').classList.add('bq-hidden');
+        document.getElementById('category-menu-grid').classList.remove('bq-hidden');
+        document.getElementById('step-1-instruction').innerText = 'Silakan tentukan menu daftar kategori bouquet bunga terlebih dahulu.';
+    }
+
+    function dapatkanGambarBungaBerdasarkanId(bungaId) {
+        for (let kat in ASSET_BOUQUETS) {
+            let temukan = ASSET_BOUQUETS[kat].items.find(b => b.id.trim().toLowerCase() === bungaId.trim().toLowerCase());
+            if (temukan) return temukan.img;
+        }
+        return ASSET_BOUQUETS['A'].items[0].img;
+    }
+
+    function initOptions(containerId, dataArray, keyName, isPaper = false, isBg = false, isFx = false, extraData = null) {
+        const target = document.getElementById(containerId);
+        target.innerHTML = '';
+        
+        dataArray.forEach(item => {
+            const div = document.createElement('div');
+            div.className = 'bq-item';
+            if(extraData && extraData.collId) {
+                div.setAttribute('data-collection', extraData.collId);
+            }
+            
+            if(userSelection[keyName].trim().toLowerCase() === item.id.trim().toLowerCase()) {
+                div.classList.add('bq-selected-item');
+                userSelection[keyName] = item.id;
+            }
+            
+            div.onclick = function() {
+                document.querySelectorAll(`#${containerId} .bq-item`).forEach(el => el.classList.remove('bq-selected-item'));
+                div.classList.add('bq-selected-item');
+                userSelection[keyName] = item.id;
+            };
+
+            if(isPaper) {
+                const pvw = document.createElement('div');
+                pvw.className = 'bq-color-preview' + (item.lined ? ' preview-lined' : '');
+                pvw.style.backgroundColor = item.hex;
+                div.appendChild(pvw);
+            } else if(isBg) {
+                const pvw = document.createElement('div'); 
+                pvw.className = 'bq-color-preview';
+                if(item.isStarry) pvw.classList.add('canvas-starry');
+                else pvw.style.backgroundColor = item.val;
+                div.appendChild(pvw);
+            } else if(isFx) { 
+                const pvw = document.createElement('div');
+                pvw.className = 'bq-color-preview';
+                const iconContainer = document.createElement('div');
+                iconContainer.className = 'shape-icon-container';
+                const shape = document.createElement('div');
+                shape.className = item.shapeClass;
+                iconContainer.appendChild(shape);
+                pvw.appendChild(iconContainer);
+                div.appendChild(pvw);
+            } else {
+                const img = document.createElement('img');
+                img.src = item.img;
+                img.crossOrigin = "anonymous";
+                div.appendChild(img);
+            }
+
+            const label = document.createElement('span');
+            label.innerText = item.name;
+            div.appendChild(label);
+            target.appendChild(div);
+        });
+    }
+
+    function showStep(stepNum) {
+        const photoInputEl = document.getElementById('input-photo-url');
+        if (photoInputEl) {
+            userSelection.userPhoto = photoInputEl.value.trim();
+        }
+
+        document.querySelectorAll('.bq-step-content').forEach(el => el.classList.add('bq-hidden'));
+        document.getElementById(`step-${stepNum}`).classList.remove('bq-hidden');
+        
+        const btnToggleFs = document.getElementById('fullscreen-toggle-btn');
+        if(btnToggleFs) {
+            if(stepNum === 6) btnToggleFs.classList.remove('bq-hidden');
+            else btnToggleFs.classList.add('bq-hidden');
+        }
+
+        document.querySelectorAll('.bq-progress-step').forEach((el, index) => {
+            if(index < stepNum) el.classList.add('bq-active-step');
+            else el.classList.remove('bq-active-step');
+        });
+    }
+
+    function bangunSistemkelopak(containerId, fxId) {
+        hancurkanSistemkelopak();
+        const container = document.getElementById(containerId);
+        const effect = ASSET_EFFECTS.find(e => e.id === fxId);
+        if(!effect || fxId === 'none' || !container) return;
+
+        activePetalsInterval = setInterval(() => {
+            const petal = document.createElement('div');
+            petal.className = `bq-petal ${effect.className}`;
+            
+            const size = Math.random() * 12 + 8;
+            petal.style.width = `${size}px`;
+            petal.style.height = `${size}px`;
+            petal.style.left = `${Math.random() * 100}%`;
+            
+            const duration = Math.random() * 3 + 3;
+            petal.style.animationDuration = `${duration}s`;
+            petal.style.setProperty('--sway-x', `${Math.random() * 80 - 40}px`);
+            petal.style.setProperty('--rot-deg', `${Math.random() * 360 + 180}deg`);
+            
+            container.appendChild(petal);
+            setTimeout(() => petal.remove(), duration * 1000);
+        }, 400);
+    }
+
+    function hancurkanSistemkelopak() {
+        if(activePetalsInterval) clearInterval(activePetalsInterval);
+        document.querySelectorAll('.bq-petal').forEach(el => el.remove());
+    }
+
+    function updateAplikasiBackground(bgId) {
+        const selectedBg = ASSET_BACKGROUNDS.find(b => b.id === bgId);
+        const creatorCanvas = document.getElementById('creator-preview-canvas');
+        const wrapper = document.getElementById('global-wrapper');
+        const receiverCanvas = document.getElementById('canvas-view');
+
+        if(selectedBg && selectedBg.isStarry) {
+            isCurrentBgStarry = true; 
+            currentBgHexValue = '#090a0f';
+            wrapper.className = 'bq-wrapper starry-night-active';
+            if(creatorCanvas) creatorCanvas.className = 'bq-live-canvas canvas-starry';
+            if(receiverCanvas) receiverCanvas.className = 'bq-live-canvas canvas-starry';
+        } else if(selectedBg) {
+            isCurrentBgStarry = false;
+            currentBgHexValue = selectedBg.val;
+            wrapper.className = 'bq-wrapper';
+            wrapper.style.backgroundColor = selectedBg.val;
+            if(creatorCanvas) {
+                creatorCanvas.className = 'bq-live-canvas';
+                creatorCanvas.style.background = selectedBg.val; 
+            } 
+            if(receiverCanvas) { 
+                receiverCanvas.className = 'bq-live-canvas';
+                receiverCanvas.style.background = selectedBg.val;
+            }
+        }
+    }
+
+    function jalankanPratinjau() {
+        const photoInputEl = document.getElementById('input-photo-url');
+        if (photoInputEl) {
+            userSelection.userPhoto = photoInputEl.value.trim();
+        }
+
+        showStep(6);
+        document.getElementById('final-action-block').classList.remove('visible'); 
+        document.getElementById('share-output').classList.add('bq-hidden');
+        updateAplikasiBackground(userSelection.bg);
+
+        isFullScreenModeOn = true; 
+        toggleModeFullScreenKarya(); 
+
+        const imgEl = document.getElementById('creator-bouquet-img');
+        imgEl.classList.remove('pop-hd-animation');
+        imgEl.crossOrigin = "anonymous";
+        imgEl.src = dapatkanGambarBungaBerdasarkanId(userSelection.bouquet);
+
+        bangunSistemkelopak('creator-petals', userSelection.fx);
+        applyPhotoFrame('creator-photo-frame', 'creator-photo-preview', userSelection.userPhoto);
+
+        const pap = ASSET_PAPERS.find(p => p.id === userSelection.paper);
+        const card = document.getElementById('preview-letter-card'); 
+        card.style.backgroundColor = pap ? pap.hex : '#ffffff';
+        card.style.color = pap ? pap.text : '#222222';
+
+        if(pap && pap.lined) card.classList.add('lined-card-style'); 
+        else card.classList.remove('lined-card-style');
+
+        const fnt = ASSET_FONTS.find(f => f.id === userSelection.font); 
+        card.style.fontFamily = fnt ? fnt.family : 'inherit';
+
+        clearTimeout(typingTimeout1); 
+        clearTimeout(typingTimeout2);
+        clearTimeout(typingTimeout3);
+
+        const txtTo = userSelection.to ? `untuk: ${userSelection.to}` : 'untuk: Seseorang';
+        const txtMsg = userSelection.msg ? userSelection.msg : 'Tidak ada pesan tertulis.';
+        const txtFrom = userSelection.from ? `Dari: ${userSelection.from}` : 'Dari: Anonim';
+
+        const elTo = document.getElementById('preview-display-to');
+        const elMsg = document.getElementById('preview-display-msg'); 
+        const elFrom = document.getElementById('preview-display-from');
+
+        elTo.innerHTML = '';
+        elMsg.innerHTML = '';
+        elFrom.innerHTML = '';
+
+        setTimeout(() => imgEl.classList.add('pop-hd-animation'), 250);
+
+        setTimeout(() => {
+            document.getElementById('final-action-block').classList.add('visible');
+        }, 700);
+
+        setTimeout(() => {
+            startPremiumTypewriter(elTo, txtTo, 30, () => {
+                startPremiumTypewriter(elMsg, txtMsg, 22, () => { 
+                    startPremiumTypewriter(elFrom, txtFrom, 30, null);
+                });
+            });
+        }, 900);
+    }
+
+    function startPremiumTypewriter(element, fullText, speed, onComplete) {
+        element.classList.add('is-typing-active');
+        let charIndex = 0;
+        element.innerHTML = '';
+
+        function typeCharacter() {
+            if (charIndex < fullText.length) {
+                element.innerHTML += fullText.charAt(charIndex);
+                charIndex++;
+                setTimeout(typeCharacter, speed);
+            } else {
+                element.classList.remove('is-typing-active');
+                if(onComplete) onComplete();
+            }
+        }
+        typeCharacter();
+    }
+
+    function kembaliDariLangkah6() {
+        hancurkanSistemkelopak();
+        const wrapper = document.getElementById('global-wrapper');
+        wrapper.className = 'bq-wrapper';
+        wrapper.style.backgroundColor = '#faf8f6';
+        wrapper.style.backgroundImage = 'none';
+        showStep(5);
+    }
+
+    function encodeCompactPayload() {
+        const compact = {
+            b: userSelection.bouquet,
+            p: userSelection.paper,
+            t: userSelection.to,
+            m: userSelection.msg,
+            f: userSelection.from,
+            bg: userSelection.bg,
+            fx: userSelection.fx,
+            fn: userSelection.font,
+            ph: (userSelection.userPhoto || '').trim()
+        };
+        return btoa(unescape(encodeURIComponent(JSON.stringify(compact)))).replace(/=/g, '');
+    }
+
+    async function buildAndGenerateLink() {
+        const photoInputEl = document.getElementById('input-photo-url');
+        if (photoInputEl) {
+            userSelection.userPhoto = photoInputEl.value.trim();
+        }
+
+        const statusEl = document.getElementById('copy-status-text');
+        const inputEl = document.getElementById('link-text-input');
+        const shareBox = document.getElementById('share-output');
+
+        const cleanB64 = encodeCompactPayload();
+        const baseUrl = window.location.origin + window.location.pathname;
+        const finalLink = `${baseUrl}?g=${cleanB64}`;
+
+        inputEl.value = finalLink;
+        shareBox.classList.remove('bq-hidden');
+        statusEl.innerText = "✔ TAUTAN SIAP DIBAGIKAN!";
+
+        await salinKeClipboard(finalLink, statusEl);
+
+        const wrapperContainer = document.getElementById('global-wrapper');
+        if (wrapperContainer) {
+            wrapperContainer.scrollTo({ top: wrapperContainer.scrollHeight, behavior: 'smooth' });
+        }
+    }
+
+    async function salinKeClipboard(text, statusEl) {
+        const btnSalin = document.getElementById('btn-salin-merah');
+        try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                await navigator.clipboard.writeText(text);
+                if (statusEl) statusEl.innerText = "LINK TELAH TERCOPY!";
+                if (btnSalin) {
+                    btnSalin.innerText = "Tersalin";
+                    setTimeout(() => { btnSalin.innerText = "Salin"; }, 1800);
+                }
+                return true;
+            }
+        } catch (_) {}
+
+        const inputEl = document.getElementById('link-text-input');
+        if (inputEl) {
+            inputEl.focus();
+            inputEl.select();
+            inputEl.setSelectionRange(0, inputEl.value.length);
+            try {
+                document.execCommand('copy');
+                if (statusEl) statusEl.innerText = " LINK TELAH TERCOPY!";
+                if (btnSalin) {
+                    btnSalin.innerText = "Tersalin";
+                    setTimeout(() => { btnSalin.innerText = "Salin"; }, 1800);
+                }
+                return true;
+            } catch (_) {
+                if (statusEl) statusEl.innerText = "Tekan & tahan kotak link untuk menyalin";
+                return false;
+            }
+        }
+        return false;
+    }
+
+    function salinTautanManual() {
+        const inputEl = document.getElementById('link-text-input');
+        const statusEl = document.getElementById('copy-status-text');
+        if (!inputEl || !inputEl.value) return;
+        salinKeClipboard(inputEl.value, statusEl);
+    }
+
+    function periksaParameterUrl() {
+        const urlParams = new URLSearchParams(window.location.search); 
+        const encodedG = urlParams.get('g');
+        const encodedGift = urlParams.get('gift');
+
+        if (encodedG) {
+            try {
+                let pad = (4 - (encodedG.length % 4)) % 4;
+                let restored = encodedG + '='.repeat(pad);
+                let c = JSON.parse(decodeURIComponent(escape(atob(restored))));
+                if (c && c.b) {
+                    const parsed = {
+                        bouquet: c.b,
+                        paper: c.p || 'Classic',
+                        to: c.t || '',
+                        msg: c.m || '',
+                        from: c.f || '',
+                        bg: c.bg || 'Maroon',
+                        fx: c.fx || 'rose',
+                        font: c.fn || 'Garamond',
+                        userPhoto: c.ph || ''
+                    };
+                    userSelection = parsed;
+                    renderReceiverView(parsed);
+                }
+            } catch (e) {
+                console.error("Format data tautan rusak.", e);
+            }
+            return;
+        }
+
+        if (encodedGift) {
+            try {
+                let paddingNeeded = (4 - (encodedGift.length % 4)) % 4;
+                let restoredBase64 = encodedGift + '='.repeat(paddingNeeded);
+                let parsed = JSON.parse(decodeURIComponent(escape(atob(restoredBase64))));
+                if (parsed && parsed.bouquet) {
+                    userSelection = parsed;
+                    renderReceiverView(parsed);
+                }
+            } catch(e) {
+                console.error("Format data tautan rusak.", e);
+            }
+        }
+    }
+
+    function renderReceiverView(data) {
+        document.getElementById('creator-view').classList.add('bq-hidden'); 
+        document.getElementById('bq-global-progress').classList.add('bq-hidden'); 
+        document.getElementById('receiver-view').classList.remove('bq-hidden');
+
+        updateAplikasiBackground(data.bg);
+
+        const imgEl = document.getElementById('receiver-bouquet-img');
+        imgEl.classList.remove('pop-hd-animation'); 
+        imgEl.crossOrigin = "anonymous";
+        imgEl.src = dapatkanGambarBungaBerdasarkanId(data.bouquet);
+
+        bangunSistemkelopak('receiver-petals', data.fx);
+        applyPhotoFrame('receiver-photo-frame', 'receiver-photo-preview', data.userPhoto);
+
+        const pap = ASSET_PAPERS.find(p => p.id === data.paper); 
+        const card = document.getElementById('letter-card'); 
+        card.style.backgroundColor = pap ? pap.hex : '#ffffff';
+        card.style.color = pap ? pap.text : '#222222';
+
+        if(pap && pap.lined) card.classList.add('lined-card-style'); 
+        else card.classList.remove('lined-card-style');
+
+        const fnt = ASSET_FONTS.find(f => f.id === data.font); 
+        card.style.fontFamily = fnt ? fnt.family : 'inherit';
+
+        const txtTo = data.to ? `untuk: ${data.to}` : 'untuk: Seseorang'; 
+        const txtMsg = data.msg ? data.msg : 'Tidak ada pesan.'; 
+        const txtFrom = data.from ? `Dari: ${data.from}` : 'Dari: Anonim';
+
+        const elTo = document.getElementById('display-to'); 
+        const elMsg = document.getElementById('display-msg'); 
+        const elFrom = document.getElementById('display-from');
+
+        elTo.innerHTML = ''; 
+        elMsg.innerHTML = ''; 
+        elFrom.innerHTML = '';
+
+        setTimeout(() => imgEl.classList.add('pop-hd-animation'), 250);
+
+        setTimeout(() => { 
+            startPremiumTypewriter(elTo, txtTo, 35, () => { 
+                startPremiumTypewriter(elMsg, txtMsg, 22, () => { 
+                    startPremiumTypewriter(elFrom, txtFrom, 35, null);
+                });
+            });
+        }, 800);
+    }
+
+    function sinkronkanTeksKartuSimetris(isCreator) {
+        if (isCreator) {
+            document.getElementById('preview-display-to').innerText = userSelection.to ? `untuk: ${userSelection.to}` : 'untuk: Seseorang';
+            document.getElementById('preview-display-msg').innerText = userSelection.msg ? userSelection.msg : 'Tidak ada pesan tertulis.';
+            document.getElementById('preview-display-from').innerText = userSelection.from ? `Dari: ${userSelection.from}` : 'Dari: Anonim';
+        } else {
+            document.getElementById('display-to').innerText = userSelection.to ? `untuk: ${userSelection.to}` : 'untuk: Seseorang';
+            document.getElementById('display-msg').innerText = userSelection.msg ? userSelection.msg : 'Tidak ada pesan.';
+            document.getElementById('display-from').innerText = userSelection.from ? `Dari: ${userSelection.from}` : 'Dari: Anonim';
+        }
+    }
+
+    function gambarKeKanvas916(sourceCanvas, targetW, targetH, bgColor) {
+        const outCanvas = document.createElement('canvas');
+        outCanvas.width = targetW;
+        outCanvas.height = targetH;
+        const ctx = outCanvas.getContext('2d');
+
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, targetW, targetH);
+
+        if (isCurrentBgStarry) {
+            const grad = ctx.createRadialGradient(targetW * 0.5, targetH, targetH * 0.05, targetW * 0.5, targetH * 0.5, targetH);
+            grad.addColorStop(0, '#1b2735');
+            grad.addColorStop(1, '#090a0f');
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, targetW, targetH);
+
+            ctx.fillStyle = '#ffffff';
+            const stars = [
+                [0.12, 0.14, 2.2], [0.55, 0.09, 1.8], [0.82, 0.22, 2.4], [0.24, 0.34, 1.6],
+                [0.72, 0.45, 2.0], [0.18, 0.62, 1.9], [0.86, 0.71, 2.2], [0.42, 0.83, 1.7]
+            ];
+            stars.forEach(([sx, sy, sr]) => {
+                ctx.beginPath();
+                ctx.arc(sx * targetW, sy * targetH, sr, 0, Math.PI * 2);
+                ctx.fill();
+            });
+        }
+
+        const padX = targetW * 0.07;
+        const padY = targetH * 0.07;
+        const availW = targetW - padX * 2;
+        const availH = targetH - padY * 2;
+
+        const scale = Math.min(availW / sourceCanvas.width, availH / sourceCanvas.height);
+        const drawW = Math.round(sourceCanvas.width * scale);
+        const drawH = Math.round(sourceCanvas.height * scale);
+        const drawX = Math.round((targetW - drawW) / 2);
+        const drawY = Math.round((targetH - drawH) / 2);
+
+        ctx.drawImage(sourceCanvas, drawX, drawY, drawW, drawH);
+        return outCanvas;
+    }
+
+    function simpanGambarKarya(mode) {
+        const isCreator = mode === 'creator';
+        const target = document.getElementById(isCreator ? 'capture-creator-target' : 'capture-receiver-target');
+        const imgEl = document.getElementById(isCreator ? 'creator-bouquet-img' : 'receiver-bouquet-img');
+        if (!target) return;
+
+        sinkronkanTeksKartuSimetris(isCreator);
+        if (imgEl) imgEl.classList.add('pop-hd-animation');
+        target.classList.add('capturing-symmetrical');
+
+        let targetBg = isCurrentBgStarry ? '#090a0f' : (currentBgHexValue || '#faf8f6');
+        hancurkanSistemkelopak();
+
+        let oldFilter = "";
+        if (imgEl) {
+            oldFilter = imgEl.style.filter;
+            imgEl.style.filter = "none";
+            imgEl.style.webkitFilter = "none";
+        }
+
+        const rect = target.getBoundingClientRect();
+
+        html2canvas(target, {
+            useCORS: true,
+            allowTaint: false,
+            scale: 2,
+            width: Math.round(rect.width),
+            height: Math.round(rect.height),
+            backgroundColor: null,
+            logging: false,
+            scrollX: 0,
+            scrollY: -window.scrollY
+        }).then(rawCanvas => {
+            const canvas916 = gambarKeKanvas916(rawCanvas, 1080, 1920, targetBg);
+            const dataUrl = canvas916.toDataURL('image/png');
+            const safeName = (userSelection.bouquet || 'Bouquet').replace(/[^a-zA-Z0-9_-]/g, '_');
+
+            const link = document.createElement('a');
+            link.download = `DailyGift-${safeName}-9x16.png`;
+            link.href = dataUrl;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            const modalTitleEl = document.querySelector('#save-modal-title span:first-child');
+            const modalImg = document.getElementById('modal-generated-image');
+            const modalOverlay = document.getElementById('save-image-modal');
+            if (modalTitleEl) modalTitleEl.innerText = 'Simpan Gambar Bouquet (9:16)';
+            if (modalImg && modalOverlay) {
+                modalImg.src = dataUrl;
+                modalOverlay.classList.add('active');
+            }
+        }).catch(err => {
+            console.error("Gagal membuat gambar:", err);
+            alert("Gagal menyimpan gambar. Jika memakai link foto eksternal, pastikan link mengarah langsung ke file gambar.");
+        }).finally(() => {
+            target.classList.remove('capturing-symmetrical');
+            if (imgEl) {
+                imgEl.style.filter = oldFilter;
+                imgEl.style.webkitFilter = oldFilter;
+            }
+            bangunSistemkelopak(isCreator ? 'creator-petals' : 'receiver-petals', userSelection.fx);
+        });
+    }
+
+    /* =====================================================================
+       ENCODER GIF89a HD (TANPA DEPENDENSI EKSTERNAL)
+       ===================================================================== */
+    function encodeGifFrames(frames, width, height, delayCentiseconds) {
+        const out = [];
+        const writeByte = (b) => out.push(b & 0xff);
+        const writeBytes = (arr) => { for (let i = 0; i < arr.length; i++) out.push(arr[i] & 0xff); };
+        const writeShort = (v) => { writeByte(v); writeByte(v >> 8); };
+
+        // Header GIF89a
+        writeBytes([0x47, 0x49, 0x46, 0x38, 0x39, 0x61]);
+        writeShort(width);
+        writeShort(height);
+
+        // Global Color Table 256 warna (RGB 3-3-2)
+        writeByte(0x80 | 0x70 | 0x07);
+        writeByte(0x00);
+        writeByte(0x00);
+
+        for (let i = 0; i < 256; i++) {
+            const r = ((i >> 5) & 0x07) * 255 / 7;
+            const g = ((i >> 2) & 0x07) * 255 / 7;
+            const b = (i & 0x03) * 255 / 3;
+            writeByte(Math.round(r));
+            writeByte(Math.round(g));
+            writeByte(Math.round(b));
+        }
+
+        // Netscape 2.0 Looping Extension (infinite loop)
+        writeBytes([0x21, 0xff, 0x0b]);
+        writeBytes([0x4e, 0x45, 0x54, 0x53, 0x43, 0x41, 0x50, 0x45, 0x32, 0x2e, 0x30]);
+        writeBytes([0x03, 0x01, 0x00, 0x00, 0x00]);
+
+        function lzwEncode(indices, minCodeSize) {
+            const clearCode = 1 << minCodeSize;
+            const eoiCode = clearCode + 1;
+            let codeSize = minCodeSize + 1;
+            let nextCode = eoiCode + 1;
+            const maxCode = 4096;
+
+            let dict = new Map();
+            function resetDict() {
+                dict = new Map();
+                codeSize = minCodeSize + 1;
+                nextCode = eoiCode + 1;
+            }
+
+            let bitBuffer = 0;
+            let bitCount = 0;
+            const chunks = [];
+            let curChunk = [];
+
+            function flushChunk(force) {
+                if (curChunk.length >= 255 || (force && curChunk.length > 0)) {
+                    chunks.push(curChunk.length, ...curChunk);
+                    curChunk = [];
+                }
+            }
+
+            function emitCode(code) {
+                bitBuffer |= (code << bitCount);
+                bitCount += codeSize;
+                while (bitCount >= 8) {
+                    curChunk.push(bitBuffer & 0xff);
+                    bitBuffer >>= 8;
+                    bitCount -= 8;
+                    flushChunk(false);
+                }
+            }
+
+            resetDict();
+            emitCode(clearCode);
+
+            if (indices.length > 0) {
+                let cur = indices[0];
+                for (let i = 1; i < indices.length; i++) {
+                    const k = indices[i];
+                    const key = (cur << 8) | k;
+                    if (dict.has(key)) {
+                        cur = dict.get(key);
+                    } else {
+                        emitCode(cur);
+                        if (nextCode < maxCode) {
+                            dict.set(key, nextCode++);
+                            if (nextCode > (1 << codeSize) && codeSize < 12) {
+                                codeSize++;
+                            }
+                        } else {
+                            emitCode(clearCode);
+                            resetDict();
+                        }
+                        cur = k;
+                    }
+                }
+                emitCode(cur);
+            }
+
+            emitCode(eoiCode);
+            if (bitCount > 0) {
+                curChunk.push(bitBuffer & 0xff);
+            }
+            flushChunk(true);
+            chunks.push(0x00);
+            return chunks;
+        }
+
+        for (let f = 0; f < frames.length; f++) {
+            writeBytes([0x21, 0xf9, 0x04, 0x04]);
+            writeShort(delayCentiseconds);
+            writeBytes([0x00, 0x00]);
+
+            writeByte(0x2c);
+            writeShort(0);
+            writeShort(0);
+            writeShort(width);
+            writeShort(height);
+            writeByte(0x00);
+
+            const rgba = frames[f];
+            const idx = new Uint8Array(width * height);
+            for (let p = 0, q = 0; p < rgba.length; p += 4, q++) {
+                const r3 = (rgba[p] >> 5) & 0x07;
+                const g3 = (rgba[p + 1] >> 5) & 0x07;
+                const b2 = (rgba[p + 2] >> 6) & 0x03;
+                idx[q] = (r3 << 5) | (g3 << 2) | b2;
+            }
+
+            writeByte(8);
+            const compressed = lzwEncode(idx, 8);
+            writeBytes(compressed);
+        }
+
+        writeByte(0x3b);
+        return new Blob([new Uint8Array(out)], { type: 'image/gif' });
+    }
+
+    function gambarBentukKelopakGif(ctx, fxId, x, y, size, angle) {
+        if (!fxId || fxId === 'none') return;
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(angle);
+
+        switch (fxId) {
+            case 'rose': {
+                ctx.fillStyle = '#b3002d';
+                ctx.beginPath();
+                ctx.moveTo(0, -size * 0.7);
+                ctx.bezierCurveTo(size * 0.85, -size * 0.45, size * 0.8, size * 0.65, 0, size * 0.75);
+                ctx.bezierCurveTo(-size * 0.8, size * 0.65, -size * 0.85, -size * 0.45, 0, -size * 0.7);
+                ctx.fill();
+                break;
+            }
+            case 'sakura': {
+                ctx.fillStyle = '#ffb7c5';
+                ctx.beginPath();
+                ctx.moveTo(0, -size * 0.75);
+                ctx.bezierCurveTo(size * 0.8, -size * 0.35, size * 0.65, size * 0.65, 0, size * 0.7);
+                ctx.bezierCurveTo(-size * 0.65, size * 0.65, -size * 0.8, -size * 0.35, 0, -size * 0.75);
+                ctx.fill();
+                break;
+            }
+            case 'sunflower': {
+                ctx.fillStyle = '#ffd700';
+                ctx.strokeStyle = '#b8860b';
+                ctx.lineWidth = 1.4;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, size * 0.75, size * 0.36, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.stroke();
+                break;
+            }
+            case 'whiterose': {
+                ctx.fillStyle = '#ffffff';
+                ctx.strokeStyle = '#d8d0cc';
+                ctx.lineWidth = 1.2;
+                ctx.beginPath();
+                ctx.moveTo(0, -size * 0.7);
+                ctx.bezierCurveTo(size * 0.85, -size * 0.45, size * 0.8, size * 0.65, 0, size * 0.75);
+                ctx.bezierCurveTo(-size * 0.8, size * 0.65, -size * 0.85, -size * 0.45, 0, -size * 0.7);
+                ctx.fill();
+                ctx.stroke();
+                break;
+            }
+            case 'goldleaf': {
+                ctx.fillStyle = '#e5be52';
+                ctx.beginPath();
+                ctx.ellipse(0, 0, size * 0.8, size * 0.38, 0.3, 0, Math.PI * 2);
+                ctx.fill();
+                break;
+            }
+        }
+        ctx.restore();
+    }
+
+    async function simpanGifKarya(mode) {
+        const isCreator = mode === 'creator';
+        const target = document.getElementById(isCreator ? 'capture-creator-target' : 'capture-receiver-target');
+        const imgEl = document.getElementById(isCreator ? 'creator-bouquet-img' : 'receiver-bouquet-img');
+        const btnGif = document.getElementById(isCreator ? 'btn-download-gif-creator' : 'btn-download-gif-receiver');
+        if (!target) return;
+
+        const labelAsli = btnGif ? btnGif.innerText : '';
+        if (btnGif) {
+            btnGif.disabled = true;
+            btnGif.innerText = "⏳ Menyiapkan GIF HD...";
+        }
+
+        sinkronkanTeksKartuSimetris(isCreator);
+        if (imgEl) imgEl.classList.add('pop-hd-animation');
+        target.classList.add('capturing-symmetrical');
+
+        let targetBg = isCurrentBgStarry ? '#090a0f' : (currentBgHexValue || '#faf8f6');
+        hancurkanSistemkelopak();
+
+        let oldFilter = "";
+        if (imgEl) {
+            oldFilter = imgEl.style.filter;
+            imgEl.style.filter = "none";
+            imgEl.style.webkitFilter = "none";
+        }
+
+        try {
+            const rect = target.getBoundingClientRect();
+            const rawCanvas = await html2canvas(target, {
+                useCORS: true,
+                allowTaint: false,
+                scale: 2,
+                width: Math.round(rect.width),
+                height: Math.round(rect.height),
+                backgroundColor: null,
+                logging: false,
+                scrollX: 0,
+                scrollY: -window.scrollY
+            });
+
+            // Rasio 9:16 HD untuk GIF
+            const gifW = 450;
+            const gifH = 800;
+            const static916Canvas = gambarKeKanvas916(rawCanvas, gifW, gifH, targetBg);
+
+            const workCanvas = document.createElement('canvas');
+            workCanvas.width = gifW;
+            workCanvas.height = gifH;
+            const wCtx = workCanvas.getContext('2d', { willReadFrequently: true });
+            wCtx.imageSmoothingEnabled = true;
+            wCtx.imageSmoothingQuality = 'high';
+
+            const selectedFx = userSelection.fx || 'none';
+            const petals = [];
+            if (selectedFx !== 'none') {
+                for (let i = 0; i < 20; i++) {
+                    petals.push({
+                        x: ((i * 71) % (gifW - 36)) + 18,
+                        startY: ((i * 59) % (gifH - 40)),
+                        speedY: 42 + (i % 6) * 8,
+                        swayAmp: 12 + (i % 4) * 5,
+                        size: 11 + (i % 4) * 3,
+                        rotSpeed: (i % 2 === 0 ? 1 : -1) * (0.35 + (i % 3) * 0.12)
+                    });
+                }
+            }
+
+            const totalFrames = 12;
+            const frameBuffers = [];
+
+            for (let f = 0; f < totalFrames; f++) {
+                wCtx.clearRect(0, 0, gifW, gifH);
+                wCtx.drawImage(static916Canvas, 0, 0, gifW, gifH);
+
+                if (selectedFx !== 'none') {
+                    for (let p = 0; p < petals.length; p++) {
+                        const pt = petals[p];
+                        const py = ((pt.startY + f * pt.speedY) % (gifH + 40)) - 20;
+                        const px = pt.x + Math.sin(f * 0.65 + p * 0.9) * pt.swayAmp;
+                        const angle = f * pt.rotSpeed + p;
+                        gambarBentukKelopakGif(wCtx, selectedFx, px, py, pt.size, angle);
+                    }
+                }
+
+                frameBuffers.push(wCtx.getImageData(0, 0, gifW, gifH).data);
+            }
+
+            const gifBlob = encodeGifFrames(frameBuffers, gifW, gifH, 10);
+            const gifUrl = URL.createObjectURL(gifBlob);
+            const safeName = (userSelection.bouquet || 'Bouquet').replace(/[^a-zA-Z0-9_-]/g, '_');
+
+            const dlLink = document.createElement('a');
+            dlLink.download = `DailyGift-${safeName}-9x16.gif`;
+            dlLink.href = gifUrl;
+            document.body.appendChild(dlLink);
+            dlLink.click();
+            document.body.removeChild(dlLink);
+
+            const modalTitleEl = document.querySelector('#save-modal-title span:first-child');
+            const modalImg = document.getElementById('modal-generated-image');
+            const modalOverlay = document.getElementById('save-image-modal');
+            if (modalTitleEl) modalTitleEl.innerText = 'Simpan GIF Bouquet HD (9:16)';
+            if (modalImg && modalOverlay) {
+                modalImg.src = gifUrl;
+                modalOverlay.classList.add('active');
+            }
+        } catch (err) {
+            console.error("Gagal membuat GIF:", err);
+            alert("Gagal membuat GIF. Pastikan gambar Bouquet/foto dapat diakses dengan baik.");
+        } finally {
+            target.classList.remove('capturing-symmetrical');
+            if (imgEl) {
+                imgEl.style.filter = oldFilter;
+                imgEl.style.webkitFilter = oldFilter;
+            }
+            bangunSistemkelopak(isCreator ? 'creator-petals' : 'receiver-petals', userSelection.fx);
+            if (btnGif) {
+                btnGif.disabled = false;
+                btnGif.innerText = labelAsli || "Simpan Sebagai GIF";
+            }
+        }
+    }
+
+    function closeSaveImageModal() {
+        const modal = document.getElementById('save-image-modal');
+        if (modal) modal.classList.remove('active');
+    }
+
+    function resetToHome() {
+        window.location.href = window.location.origin + window.location.pathname;
+    }
+
+    function toggleInfoModal(show) {
+        const modal = document.getElementById('info-modal');
+        if(show) modal.classList.add('active');
+        else modal.classList.remove('active');
+    }
+</script>
