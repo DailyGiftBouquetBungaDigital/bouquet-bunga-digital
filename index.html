@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <title>DailyGift Bouquet Digital Premium, Elegan & Custom Online</title>
     <meta name="description" content="Rangkai ungkapan cinta secara daring dengan tampilan yang elegan, rapi, dan penuh makna. Custom Bouquet digitalmu dengan kelopak gugur premium dan unduh hasil gambar Super HD.">
     <meta name="keywords" content="Bouquet digital, digital bouquet, custom Bouquet online, hadiah digital, web ucapan romantis, custom hadiah online, dailygift, ramor">
@@ -147,10 +147,26 @@
     <style>
        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&family=Sacramento&family=Libre+Bodoni:wght@400;700&display=swap');
 
-        body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #faf8f6; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; position: fixed; top: 0; left: 0; }
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; background: #faf8f6; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
         
-        .bq-wrapper { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: #faf8f6; z-index: 9999; overflow-y: auto; -webkit-overflow-scrolling: touch; transition: background 0.5s ease; padding: 20px 10px; box-sizing: border-box; scroll-behavior: smooth; }
+        .bq-wrapper { position: fixed; inset: 0; width: 100%; height: 100dvh; background: #faf8f6; z-index: 9999; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; transition: background 0.5s ease; padding: 20px 10px; box-sizing: border-box; scroll-behavior: smooth; touch-action: pan-x pan-y pinch-zoom; }
         
+        /* PERBAIKAN FULLSCREEN ANDROID: Pas di layar tanpa auto-zoom & tetap bisa di-zoom manual */
+        .bq-wrapper.bq-fullscreen-active {
+            padding: 12px 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .bq-wrapper.bq-fullscreen-active .bq-container {
+            min-height: auto;
+            margin: auto;
+        }
+        .bq-wrapper.bq-fullscreen-active #final-action-block {
+            display: none !important;
+        }
+
         .bq-wrapper.starry-night-active { background: radial-gradient(circle at bottom, #1b2735 0%, #090a0f 100%) !important; }
         .bq-wrapper.starry-night-active::before { content:""; position: absolute; width: 3px; height: 3px; background: transparent; box-shadow: 40px 100px #fff, 200px 80px #fff, 80px 240px #fff, 280px 120px #fff, 150px 40px #fff, 230px 290px #fff, 50px 320px #fff, 310px 200px #fff; animation: starryGlobal 4s infinite alternate; opacity: 0.8; z-index: 1; top:0; left:0; right:0; bottom:0; pointer-events:none; }
         
@@ -230,10 +246,12 @@
         .bq-next-btn { background: #800020; color: #ffffff; width: 48%; box-shadow: 0 4px 12px rgba(128, 0, 32, 0.12); }
         .bq-finish-btn { background: #800020; color: #ffffff; width: 100%; padding: 14px; font-size: 0.88rem; border-radius: 50px; border: none; font-weight: 500; cursor: pointer; box-shadow: 0 6px 20px rgba(128, 0, 32, 0.15); margin-top: 10px; }
         
-        .bq-gift-showcase-box { width: 380px !important; max-width: 380px !important; background: transparent; margin: 0 auto !important; box-sizing: border-box; padding: 14px 10px 18px 10px; position: relative; display: flex !important; flex-direction: column; align-items: center; }
-        .bq-live-canvas { width: 360px !important; height: 280px !important; position: relative; display: flex !important; justify-content: center !important; align-items: flex-end !important; background: transparent; overflow: hidden; box-sizing: border-box; margin: 0 auto; padding: 0; border-radius: 14px; }
+        /* RESPONSIF: Otomatis menyesuaikan lebar layar Android tanpa melebar / auto-zoom */
+        .bq-gift-showcase-box { width: 100% !important; max-width: 360px !important; background: transparent; margin: 0 auto !important; box-sizing: border-box; padding: 14px 8px 18px 8px; position: relative; display: flex !important; flex-direction: column; align-items: center; }
+        .bq-live-canvas { width: 100% !important; max-width: 344px !important; height: 270px !important; position: relative; display: flex !important; justify-content: center !important; align-items: flex-end !important; background: transparent; overflow: hidden; box-sizing: border-box; margin: 0 auto; padding: 0; border-radius: 14px; }
         
-        .bq-layer-element { display: block !important; width: 220px !important; height: 240px !important; max-width: 220px !important; max-height: 240px !important; object-fit: contain !important; z-index: 10; position: relative; margin: 0 auto !important; bottom: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); -webkit-filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); image-rendering: -webkit-optimize-contrast; opacity: 0; transform: scale(0.85) translateY(20px); transition: opacity 1.2s cubic-bezier(0.34, 1.56, 0.64, 1), transform 1.2s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        /* PERBAIKAN RASIO BUNGA: width: auto & height: auto menjaga proporsi asli agar tidak gepeng/penyol */
+        .bq-layer-element { display: block !important; width: auto !important; height: auto !important; max-width: 225px !important; max-height: 240px !important; object-fit: contain !important; z-index: 10; position: relative; margin: 0 auto !important; bottom: 6px; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); -webkit-filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.22)); image-rendering: -webkit-optimize-contrast; opacity: 0; transform: scale(0.85) translateY(20px); transition: opacity 1.2s cubic-bezier(0.34, 1.56, 0.64, 1), transform 1.2s cubic-bezier(0.34, 1.56, 0.64, 1); }
         .bq-layer-element.pop-hd-animation { opacity: 1 !important; transform: scale(1) translateY(0) !important; }
         .bq-gift-showcase-box.capturing-symmetrical .bq-layer-element { opacity: 1 !important; transform: none !important; transition: none !important; }
         .bq-gift-showcase-box.capturing-symmetrical .bq-polaroid-frame { transform: none !important; transition: none !important; }
@@ -255,7 +273,7 @@
         
         .lined-card-style { background-image: linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px) !important; background-size: 100% 24px !important; line-height: 24px !important; }
         
-        .bq-content-split-layout { display: flex; align-items: flex-start; justify-content: center; gap: 10px; width: 360px !important; margin: 16px auto 0 auto !important; box-sizing: border-box; position: relative; z-index: 20; }
+        .bq-content-split-layout { display: flex; align-items: flex-start; justify-content: center; gap: 10px; width: 100% !important; max-width: 344px !important; margin: 16px auto 0 auto !important; box-sizing: border-box; position: relative; z-index: 20; }
         
         .bq-polaroid-frame { width: 112px; height: 136px; background: #ffffff; padding: 7px 7px 20px 7px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); border: 1px solid rgba(0,0,0,0.04); border-radius: 4px; transform: rotate(-2deg); transition: transform 0.5s ease; flex-shrink: 0; display: none; box-sizing: border-box; overflow: hidden; }
         .bq-polaroid-frame img { width: 98px !important; height: 98px !important; max-width: 98px !important; max-height: 98px !important; object-fit: cover !important; border-radius: 2px; background: #fafafa; display: block; margin: 0 auto; }
@@ -754,12 +772,23 @@
         imgEl.src = cleanUrl;
     }
 
+    /* PERBAIKAN FULL SCREEN: Menggunakan kelas CSS rapi tanpa skala berlebih di Android */
     function toggleModeFullScreenKarya() {
+        const wrapper = document.getElementById('global-wrapper');
         const menuUtamaGroup = document.getElementById('sub-action-buttons-group');
         const barProgressGlobal = document.getElementById('bq-global-progress');
         const tombolInfoBq = document.getElementById('info-trigger-btn');
 
         isFullScreenModeOn = !isFullScreenModeOn;
+        if (wrapper) {
+            if (isFullScreenModeOn) {
+                wrapper.classList.add('bq-fullscreen-active');
+                wrapper.scrollTo({ top: 0, behavior: 'instant' });
+            } else {
+                wrapper.classList.remove('bq-fullscreen-active');
+            }
+        }
+
         [menuUtamaGroup, barProgressGlobal, tombolInfoBq].forEach(el => {
             if (!el) return;
             if (isFullScreenModeOn) el.classList.add('bq-invisible-toggle');
@@ -906,13 +935,14 @@
         if(selectedBg && selectedBg.isStarry) {
             isCurrentBgStarry = true; 
             currentBgHexValue = '#090a0f';
-            wrapper.className = 'bq-wrapper starry-night-active';
+            wrapper.classList.add('starry-night-active');
+            wrapper.style.backgroundColor = '';
             if(creatorCanvas) creatorCanvas.className = 'bq-live-canvas canvas-starry';
             if(receiverCanvas) receiverCanvas.className = 'bq-live-canvas canvas-starry';
         } else if(selectedBg) {
             isCurrentBgStarry = false;
             currentBgHexValue = selectedBg.val;
-            wrapper.className = 'bq-wrapper';
+            wrapper.classList.remove('starry-night-active');
             wrapper.style.backgroundColor = selectedBg.val;
             if(creatorCanvas) {
                 creatorCanvas.className = 'bq-live-canvas';
@@ -1009,6 +1039,7 @@
 
     function kembaliDariLangkah6() {
         hancurkanSistemkelopak();
+        isFullScreenModeOn = false;
         const wrapper = document.getElementById('global-wrapper');
         wrapper.className = 'bq-wrapper';
         wrapper.style.backgroundColor = '#faf8f6';
@@ -1206,11 +1237,38 @@
         }
     }
 
+    /* PERBAIKAN ANTI-PENYOL / ANTI-GEPENG SAAT CAPTURE: Mengunci ukuran pixel proporsional sebelum html2canvas jalan */
+    function kunciProporsiGambarSaatCapture(imgEl) {
+        if (!imgEl || !imgEl.naturalWidth || !imgEl.naturalHeight) return null;
+        const origStyle = imgEl.getAttribute('style') || '';
+        const ratio = imgEl.naturalWidth / imgEl.naturalHeight;
+        const maxW = 225;
+        const maxH = 240;
+
+        let renderW = maxW;
+        let renderH = renderW / ratio;
+        if (renderH > maxH) {
+            renderH = maxH;
+            renderW = renderH * ratio;
+        }
+
+        imgEl.style.setProperty('width', `${Math.round(renderW)}px`, 'important');
+        imgEl.style.setProperty('height', `${Math.round(renderH)}px`, 'important');
+        imgEl.style.setProperty('max-width', 'none', 'important');
+        imgEl.style.setProperty('max-height', 'none', 'important');
+        imgEl.style.setProperty('filter', 'none', 'important');
+        imgEl.style.setProperty('-webkit-filter', 'none', 'important');
+
+        return origStyle;
+    }
+
     function gambarKeKanvas916(sourceCanvas, targetW, targetH, bgColor) {
         const outCanvas = document.createElement('canvas');
         outCanvas.width = targetW;
         outCanvas.height = targetH;
         const ctx = outCanvas.getContext('2d');
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
 
         ctx.fillStyle = bgColor;
         ctx.fillRect(0, 0, targetW, targetH);
@@ -1246,7 +1304,18 @@
         const drawY = Math.round((targetH - drawH) / 2);
 
         ctx.drawImage(sourceCanvas, drawX, drawY, drawW, drawH);
-        return outCanvas;
+
+        /* Kembalikan area persis tempat kanvas bunga digambar agar kelopak di GIF sama persis posisinya dengan Halaman 6 */
+        const canvasZoneH = Math.round(drawH * (270 / Math.max(1, sourceCanvas.height / 2)));
+        return {
+            canvas: outCanvas,
+            flowerZone: {
+                x: drawX,
+                y: drawY,
+                w: drawW,
+                h: Math.min(drawH, canvasZoneH)
+            }
+        };
     }
 
     function simpanGambarKarya(mode) {
@@ -1262,13 +1331,7 @@
         let targetBg = isCurrentBgStarry ? '#090a0f' : (currentBgHexValue || '#faf8f6');
         hancurkanSistemkelopak();
 
-        let oldFilter = "";
-        if (imgEl) {
-            oldFilter = imgEl.style.filter;
-            imgEl.style.filter = "none";
-            imgEl.style.webkitFilter = "none";
-        }
-
+        const savedImgStyle = kunciProporsiGambarSaatCapture(imgEl);
         const rect = target.getBoundingClientRect();
 
         html2canvas(target, {
@@ -1280,9 +1343,9 @@
             backgroundColor: null,
             logging: false,
             scrollX: 0,
-            scrollY: -window.scrollY
+            scrollY: 0
         }).then(rawCanvas => {
-            const canvas916 = gambarKeKanvas916(rawCanvas, 1080, 1920, targetBg);
+            const { canvas: canvas916 } = gambarKeKanvas916(rawCanvas, 1080, 1920, targetBg);
             const dataUrl = canvas916.toDataURL('image/png');
             const safeName = (userSelection.bouquet || 'Bouquet').replace(/[^a-zA-Z0-9_-]/g, '_');
 
@@ -1306,9 +1369,8 @@
             alert("Gagal menyimpan gambar. Jika memakai link foto eksternal, pastikan link mengarah langsung ke file gambar.");
         }).finally(() => {
             target.classList.remove('capturing-symmetrical');
-            if (imgEl) {
-                imgEl.style.filter = oldFilter;
-                imgEl.style.webkitFilter = oldFilter;
+            if (imgEl && savedImgStyle !== null) {
+                imgEl.setAttribute('style', savedImgStyle);
             }
             bangunSistemkelopak(isCreator ? 'creator-petals' : 'receiver-petals', userSelection.fx);
         });
@@ -1444,57 +1506,72 @@
         return new Blob([new Uint8Array(out)], { type: 'image/gif' });
     }
 
-    function gambarBentukKelopakGif(ctx, fxId, x, y, size, angle) {
+    /* PERBAIKAN BENTUK KELOPAK GIF: Sama persis dengan CSS .petal-rose, .petal-sakura, .petal-sunflower, .petal-whiterose, .petal-gold */
+    function gambarBentukKelopakGif(ctx, fxId, x, y, size, angle, alpha) {
         if (!fxId || fxId === 'none') return;
         ctx.save();
+        ctx.globalAlpha = alpha;
         ctx.translate(x, y);
         ctx.rotate(angle);
 
+        const half = size / 2;
+
         switch (fxId) {
             case 'rose': {
+                ctx.rotate(-Math.PI / 4);
                 ctx.fillStyle = '#b3002d';
                 ctx.beginPath();
-                ctx.moveTo(0, -size * 0.7);
-                ctx.bezierCurveTo(size * 0.85, -size * 0.45, size * 0.8, size * 0.65, 0, size * 0.75);
-                ctx.bezierCurveTo(-size * 0.8, size * 0.65, -size * 0.85, -size * 0.45, 0, -size * 0.7);
+                ctx.moveTo(-half, -half);
+                ctx.quadraticCurveTo(half * 1.15, -half * 0.9, half, half);
+                ctx.quadraticCurveTo(-half * 0.9, half * 1.15, -half, -half);
                 ctx.fill();
                 break;
             }
             case 'sakura': {
+                ctx.rotate(-Math.PI / 6);
                 ctx.fillStyle = '#ffb7c5';
                 ctx.beginPath();
-                ctx.moveTo(0, -size * 0.75);
-                ctx.bezierCurveTo(size * 0.8, -size * 0.35, size * 0.65, size * 0.65, 0, size * 0.7);
-                ctx.bezierCurveTo(-size * 0.65, size * 0.65, -size * 0.8, -size * 0.35, 0, -size * 0.75);
+                ctx.moveTo(-half, -half * 0.85);
+                ctx.quadraticCurveTo(half * 1.15, -half * 0.85, half, half);
+                ctx.quadraticCurveTo(-half * 0.85, half * 1.15, -half, -half * 0.85);
                 ctx.fill();
                 break;
             }
             case 'sunflower': {
                 ctx.fillStyle = '#ffd700';
                 ctx.strokeStyle = '#b8860b';
-                ctx.lineWidth = 1.4;
+                ctx.lineWidth = 1.1;
                 ctx.beginPath();
-                ctx.ellipse(0, 0, size * 0.75, size * 0.36, 0, 0, Math.PI * 2);
+                ctx.moveTo(-half, -half * 0.55);
+                ctx.quadraticCurveTo(half * 0.95, -half * 0.95, half, half * 0.55);
+                ctx.quadraticCurveTo(-half * 0.95, half * 0.95, -half, -half * 0.55);
                 ctx.fill();
                 ctx.stroke();
                 break;
             }
             case 'whiterose': {
+                ctx.rotate(-Math.PI / 4);
                 ctx.fillStyle = '#ffffff';
-                ctx.strokeStyle = '#d8d0cc';
-                ctx.lineWidth = 1.2;
+                ctx.strokeStyle = 'rgba(0,0,0,0.12)';
+                ctx.lineWidth = 1;
                 ctx.beginPath();
-                ctx.moveTo(0, -size * 0.7);
-                ctx.bezierCurveTo(size * 0.85, -size * 0.45, size * 0.8, size * 0.65, 0, size * 0.75);
-                ctx.bezierCurveTo(-size * 0.8, size * 0.65, -size * 0.85, -size * 0.45, 0, -size * 0.7);
+                ctx.moveTo(-half, -half);
+                ctx.quadraticCurveTo(half * 1.15, -half * 0.9, half, half);
+                ctx.quadraticCurveTo(-half * 0.9, half * 1.15, -half, -half);
                 ctx.fill();
                 ctx.stroke();
                 break;
             }
             case 'goldleaf': {
-                ctx.fillStyle = '#e5be52';
+                const grad = ctx.createLinearGradient(-half, -half, half, half);
+                grad.addColorStop(0, '#bf953f');
+                grad.addColorStop(0.5, '#fcf6ba');
+                grad.addColorStop(1, '#b38728');
+                ctx.fillStyle = grad;
                 ctx.beginPath();
-                ctx.ellipse(0, 0, size * 0.8, size * 0.38, 0.3, 0, Math.PI * 2);
+                ctx.moveTo(-half, -half * 0.45);
+                ctx.quadraticCurveTo(half * 0.95, -half * 0.95, half, half * 0.45);
+                ctx.quadraticCurveTo(-half * 0.95, half * 0.95, -half, -half * 0.45);
                 ctx.fill();
                 break;
             }
@@ -1522,12 +1599,7 @@
         let targetBg = isCurrentBgStarry ? '#090a0f' : (currentBgHexValue || '#faf8f6');
         hancurkanSistemkelopak();
 
-        let oldFilter = "";
-        if (imgEl) {
-            oldFilter = imgEl.style.filter;
-            imgEl.style.filter = "none";
-            imgEl.style.webkitFilter = "none";
-        }
+        const savedImgStyle = kunciProporsiGambarSaatCapture(imgEl);
 
         try {
             const rect = target.getBoundingClientRect();
@@ -1540,12 +1612,12 @@
                 backgroundColor: null,
                 logging: false,
                 scrollX: 0,
-                scrollY: -window.scrollY
+                scrollY: 0
             });
 
             const gifW = 450;
             const gifH = 800;
-            const static916Canvas = gambarKeKanvas916(rawCanvas, gifW, gifH, targetBg);
+            const { canvas: static916Canvas, flowerZone } = gambarKeKanvas916(rawCanvas, gifW, gifH, targetBg);
 
             const workCanvas = document.createElement('canvas');
             workCanvas.width = gifW;
@@ -1555,21 +1627,23 @@
             wCtx.imageSmoothingQuality = 'high';
 
             const selectedFx = userSelection.fx || 'none';
+            const totalFrames = 18;
             const petals = [];
+
+            /* Menyamakan jumlah, ukuran (8-20px proporsional), ayunan (-40..+40px), dan area jatuh kelopak persis seperti Halaman 6 */
             if (selectedFx !== 'none') {
-                for (let i = 0; i < 20; i++) {
+                const count = 12;
+                for (let i = 0; i < count; i++) {
                     petals.push({
-                        x: ((i * 71) % (gifW - 36)) + 18,
-                        startY: ((i * 59) % (gifH - 40)),
-                        speedY: 42 + (i % 6) * 8,
-                        swayAmp: 12 + (i % 4) * 5,
-                        size: 11 + (i % 4) * 3,
-                        rotSpeed: (i % 2 === 0 ? 1 : -1) * (0.35 + (i % 3) * 0.12)
+                        phase: i / count,
+                        xRatio: ((i * 37 + 13) % 92 + 4) / 100,
+                        swayMax: (((i % 5) - 2) * 18),
+                        rotMax: ((180 + (i * 47) % 360) * Math.PI) / 180,
+                        size: 11 + (i % 5) * 2.2
                     });
                 }
             }
 
-            const totalFrames = 12;
             const frameBuffers = [];
 
             for (let f = 0; f < totalFrames; f++) {
@@ -1577,19 +1651,32 @@
                 wCtx.drawImage(static916Canvas, 0, 0, gifW, gifH);
 
                 if (selectedFx !== 'none') {
+                    wCtx.save();
+                    wCtx.beginPath();
+                    wCtx.rect(flowerZone.x, flowerZone.y, flowerZone.w, flowerZone.h);
+                    wCtx.clip();
+
                     for (let p = 0; p < petals.length; p++) {
                         const pt = petals[p];
-                        const py = ((pt.startY + f * pt.speedY) % (gifH + 40)) - 20;
-                        const px = pt.x + Math.sin(f * 0.65 + p * 0.9) * pt.swayAmp;
-                        const angle = f * pt.rotSpeed + p;
-                        gambarBentukKelopakGif(wCtx, selectedFx, px, py, pt.size, angle);
+                        const t = (pt.phase + f / totalFrames) % 1;
+
+                        let alpha = 0.85;
+                        if (t < 0.1) alpha = (t / 0.1) * 0.85;
+                        else if (t > 0.9) alpha = ((1 - t) / 0.1) * 0.85;
+
+                        const py = flowerZone.y - 18 + t * (flowerZone.h + 36);
+                        const px = flowerZone.x + pt.xRatio * flowerZone.w + t * pt.swayMax;
+                        const angle = t * pt.rotMax;
+
+                        gambarBentukKelopakGif(wCtx, selectedFx, px, py, pt.size, angle, alpha);
                     }
+                    wCtx.restore();
                 }
 
                 frameBuffers.push(wCtx.getImageData(0, 0, gifW, gifH).data);
             }
 
-            const gifBlob = encodeGifFrames(frameBuffers, gifW, gifH, 10);
+            const gifBlob = encodeGifFrames(frameBuffers, gifW, gifH, 11);
             const gifUrl = URL.createObjectURL(gifBlob);
             const safeName = (userSelection.bouquet || 'Bouquet').replace(/[^a-zA-Z0-9_-]/g, '_');
 
@@ -1613,9 +1700,8 @@
             alert("Gagal membuat GIF. Pastikan gambar Bouquet/foto dapat diakses dengan baik.");
         } finally {
             target.classList.remove('capturing-symmetrical');
-            if (imgEl) {
-                imgEl.style.filter = oldFilter;
-                imgEl.style.webkitFilter = oldFilter;
+            if (imgEl && savedImgStyle !== null) {
+                imgEl.setAttribute('style', savedImgStyle);
             }
             bangunSistemkelopak(isCreator ? 'creator-petals' : 'receiver-petals', userSelection.fx);
             if (btnGif) {
@@ -1643,3 +1729,5 @@
 
 <!-- 2. Script Iklan Adsterra -->
 <script data-cfasync="false" src="https://bicea.org/14/9e952118a924c762d9807e5e49267c2e"></script>
+</body>
+</html>
